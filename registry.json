@@ -1,0 +1,3142 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dev0zzz",
+  "homepage": "https://github.com/dev0zzz/ui-registry",
+  "items": [
+    {
+      "name": "tokens",
+      "type": "registry:component",
+      "title": "Design Tokens",
+      "description": "4px Grid Spacing, Animation Tokens, Semantic Colors (light/dark), Shadow Tokens, Focus Tokens.",
+      "files": [
+        {
+          "path": "registry/new-york/tokens/tokens.css",
+          "type": "registry:file",
+          "target": "src/styles/tokens.css"
+        }
+      ]
+    },
+    {
+      "name": "utils",
+      "type": "registry:component",
+      "title": "Utility Functions",
+      "description": "cn() helper - Tailwind CSS class merging with clsx + tailwind-merge.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/lib/utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "entities",
+      "type": "registry:component",
+      "title": "Entity Types",
+      "description": "Entity type definitions with icon, color, and label mappings. Customize for your domain.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/types/entities.ts",
+          "type": "registry:file",
+          "target": "src/types/entities.ts"
+        }
+      ]
+    },
+    {
+      "name": "html-utils",
+      "type": "registry:component",
+      "title": "HTML Utilities",
+      "description": "HTML string manipulation utilities - stripHtmlTags, cleanProductHtml.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/lib/html-utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-mobile",
+      "type": "registry:component",
+      "title": "useMobile Hook",
+      "description": "React hook for detecting mobile viewport using matchMedia.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-mobile.tsx",
+          "type": "registry:file",
+          "target": "src/hooks/use-mobile.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ui-accordion",
+      "type": "registry:component",
+      "title": "Accordion (Base)",
+      "description": "shadcn/ui accordion base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-accordion"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-alert-dialog",
+      "type": "registry:component",
+      "title": "AlertDialog (Base)",
+      "description": "shadcn/ui alert-dialog base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-alert-dialog"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/alert-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-alert",
+      "type": "registry:component",
+      "title": "Alert (Base)",
+      "description": "shadcn/ui alert base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-aspect-ratio",
+      "type": "registry:component",
+      "title": "AspectRatio (Base)",
+      "description": "shadcn/ui aspect-ratio base component.",
+      "dependencies": [
+        "@radix-ui/react-aspect-ratio"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/aspect-ratio.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-avatar",
+      "type": "registry:component",
+      "title": "Avatar (Base)",
+      "description": "shadcn/ui avatar base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-avatar"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-badge",
+      "type": "registry:component",
+      "title": "Badge (Base)",
+      "description": "shadcn/ui badge base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-breadcrumb",
+      "type": "registry:component",
+      "title": "Breadcrumb (Base)",
+      "description": "shadcn/ui breadcrumb base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-button",
+      "type": "registry:component",
+      "title": "Button (Base)",
+      "description": "shadcn/ui button base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-calendar",
+      "type": "registry:component",
+      "title": "Calendar (Base)",
+      "description": "shadcn/ui calendar base component.",
+      "registryDependencies": [
+        "utils",
+        "ui-button"
+      ],
+      "dependencies": [
+        "react-day-picker",
+        "date-fns"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/calendar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-card",
+      "type": "registry:component",
+      "title": "Card (Base)",
+      "description": "shadcn/ui card base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-carousel",
+      "type": "registry:component",
+      "title": "Carousel (Base)",
+      "description": "shadcn/ui carousel base component.",
+      "registryDependencies": [
+        "utils",
+        "ui-button"
+      ],
+      "dependencies": [
+        "embla-carousel-react"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/carousel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-checkbox",
+      "type": "registry:component",
+      "title": "Checkbox (Base)",
+      "description": "shadcn/ui checkbox base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-checkbox"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-collapsible",
+      "type": "registry:component",
+      "title": "Collapsible (Base)",
+      "description": "shadcn/ui collapsible base component.",
+      "dependencies": [
+        "@radix-ui/react-collapsible"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/collapsible.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-command",
+      "type": "registry:component",
+      "title": "Command (Base)",
+      "description": "shadcn/ui command base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "cmdk"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-context-menu",
+      "type": "registry:component",
+      "title": "ContextMenu (Base)",
+      "description": "shadcn/ui context-menu base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-context-menu"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/context-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-dialog",
+      "type": "registry:component",
+      "title": "Dialog (Base)",
+      "description": "shadcn/ui dialog base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-dialog"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-drawer",
+      "type": "registry:component",
+      "title": "Drawer (Base)",
+      "description": "shadcn/ui drawer base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "vaul"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/drawer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-dropdown-menu",
+      "type": "registry:component",
+      "title": "DropdownMenu (Base)",
+      "description": "shadcn/ui dropdown-menu base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-dropdown-menu"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-form",
+      "type": "registry:component",
+      "title": "Form (Base)",
+      "description": "shadcn/ui form base component.",
+      "registryDependencies": [
+        "utils",
+        "ui-label"
+      ],
+      "dependencies": [
+        "react-hook-form",
+        "@hookform/resolvers"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/form.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-hover-card",
+      "type": "registry:component",
+      "title": "HoverCard (Base)",
+      "description": "shadcn/ui hover-card base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-hover-card"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/hover-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-input",
+      "type": "registry:component",
+      "title": "Input (Base)",
+      "description": "shadcn/ui input base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-kbd",
+      "type": "registry:component",
+      "title": "Kbd (Base)",
+      "description": "shadcn/ui kbd base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/kbd.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-label",
+      "type": "registry:component",
+      "title": "Label (Base)",
+      "description": "shadcn/ui label base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-label",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-menubar",
+      "type": "registry:component",
+      "title": "Menubar (Base)",
+      "description": "shadcn/ui menubar base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-menubar"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/menubar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-pagination",
+      "type": "registry:component",
+      "title": "Pagination (Base)",
+      "description": "shadcn/ui pagination base component.",
+      "registryDependencies": [
+        "utils",
+        "ui-button"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/pagination.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-popover",
+      "type": "registry:component",
+      "title": "Popover (Base)",
+      "description": "shadcn/ui popover base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-popover"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-progress",
+      "type": "registry:component",
+      "title": "Progress (Base)",
+      "description": "shadcn/ui progress base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-progress"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-radio-group",
+      "type": "registry:component",
+      "title": "RadioGroup (Base)",
+      "description": "shadcn/ui radio-group base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-radio-group"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-resizable",
+      "type": "registry:component",
+      "title": "Resizable (Base)",
+      "description": "shadcn/ui resizable base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "react-resizable-panels"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/resizable.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-scroll-area",
+      "type": "registry:component",
+      "title": "ScrollArea (Base)",
+      "description": "shadcn/ui scroll-area base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-scroll-area"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/scroll-area.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-select",
+      "type": "registry:component",
+      "title": "Select (Base)",
+      "description": "shadcn/ui select base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-select"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-separator",
+      "type": "registry:component",
+      "title": "Separator (Base)",
+      "description": "shadcn/ui separator base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-separator"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/separator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-sheet",
+      "type": "registry:component",
+      "title": "Sheet (Base)",
+      "description": "shadcn/ui sheet base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-dialog"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-sidebar",
+      "type": "registry:component",
+      "title": "Sidebar (Base)",
+      "description": "shadcn/ui sidebar base component.",
+      "registryDependencies": [
+        "utils",
+        "ui-button",
+        "ui-input",
+        "ui-separator",
+        "ui-sheet",
+        "ui-skeleton",
+        "ui-tooltip",
+        "use-mobile"
+      ],
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/sidebar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-skeleton",
+      "type": "registry:component",
+      "title": "Skeleton (Base)",
+      "description": "shadcn/ui skeleton base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-slider",
+      "type": "registry:component",
+      "title": "Slider (Base)",
+      "description": "shadcn/ui slider base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-slider"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-sonner",
+      "type": "registry:component",
+      "title": "Sonner/Toast (Base)",
+      "description": "shadcn/ui sonner base component.",
+      "dependencies": [
+        "sonner",
+        "next-themes"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/sonner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-spinner",
+      "type": "registry:component",
+      "title": "Spinner (Base)",
+      "description": "shadcn/ui spinner base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/spinner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-switch",
+      "type": "registry:component",
+      "title": "Switch (Base)",
+      "description": "shadcn/ui switch base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-switch"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-table",
+      "type": "registry:component",
+      "title": "Table (Base)",
+      "description": "shadcn/ui table base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-tabs",
+      "type": "registry:component",
+      "title": "Tabs (Base)",
+      "description": "shadcn/ui tabs base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-tabs"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-textarea",
+      "type": "registry:component",
+      "title": "Textarea (Base)",
+      "description": "shadcn/ui textarea base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-toggle-group",
+      "type": "registry:component",
+      "title": "ToggleGroup (Base)",
+      "description": "shadcn/ui toggle-group base component.",
+      "registryDependencies": [
+        "utils",
+        "ui-toggle"
+      ],
+      "dependencies": [
+        "@radix-ui/react-toggle-group"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-toggle",
+      "type": "registry:component",
+      "title": "Toggle (Base)",
+      "description": "shadcn/ui toggle base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-toggle",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-tooltip",
+      "type": "registry:component",
+      "title": "Tooltip (Base)",
+      "description": "shadcn/ui tooltip base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-tooltip"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "accordion",
+      "type": "registry:component",
+      "title": "Accordion",
+      "description": "Atomic Accordion with size variants, card variant style. Wraps shadcn/ui Accordion.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Accordion/Accordion.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Accordion/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-accordion",
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-accordion",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:component",
+      "title": "Alert",
+      "description": "Atomic Alert with icon support and semantic variants. Wraps shadcn/ui Alert.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Alert/Alert.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Alert/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-alert",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:component",
+      "title": "AlertDialog",
+      "description": "Atomic AlertDialog compound component with typed props. Wraps shadcn/ui AlertDialog.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/AlertDialog/AlertDialog.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/AlertDialog/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-alert-dialog",
+        "ui-button",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:component",
+      "title": "AspectRatio",
+      "description": "Atomic AspectRatio wrapper. Wraps shadcn/ui AspectRatio.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/AspectRatio/AspectRatio.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/AspectRatio/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-aspect-ratio"
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:component",
+      "title": "Avatar",
+      "description": "Atomic Avatar with size variants and fallback. Wraps shadcn/ui Avatar.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Avatar/Avatar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Avatar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-avatar",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:component",
+      "title": "Badge",
+      "description": "Atomic Badge with success, warning, info variants, icon and dot support. Wraps shadcn/ui Badge.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Badge/badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Badge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-badge",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "boolean-indicator",
+      "type": "registry:component",
+      "title": "BooleanIndicator",
+      "description": "Boolean indicator with check/x icons and color variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/BooleanIndicator/BooleanIndicator.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/BooleanIndicator/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:component",
+      "title": "Breadcrumb",
+      "description": "Atomic Breadcrumb wrapper. Wraps shadcn/ui Breadcrumb.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Breadcrumb/Breadcrumb.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Breadcrumb/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-breadcrumb"
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:component",
+      "title": "Button",
+      "description": "Atomic Button with isLoading spinner, ref as prop (React 19), CVA variants. Wraps shadcn/ui Button.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Button/button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Button/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:component",
+      "title": "Calendar",
+      "description": "Atomic Calendar with size variants. Wraps shadcn/ui Calendar.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Calendar/Calendar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Calendar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-button",
+        "ui-calendar",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:component",
+      "title": "Card",
+      "description": "Atomic Card with variant (outline, ghost, elevated) and padding variants. Wraps shadcn/ui Card.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Card/card.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Card/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-card",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:component",
+      "title": "Carousel",
+      "description": "Atomic Carousel with size and gap variants. Wraps shadcn/ui Carousel.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Carousel/Carousel.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Carousel/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-carousel",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:component",
+      "title": "Checkbox",
+      "description": "Atomic Checkbox with size and error variants. Wraps shadcn/ui Checkbox.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Checkbox/checkbox.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Checkbox/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-checkbox",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:component",
+      "title": "Collapsible",
+      "description": "Atomic Collapsible with trigger and animation. Wraps shadcn/ui Collapsible.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Collapsible/Collapsible.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Collapsible/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-collapsible",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:component",
+      "title": "Combobox",
+      "description": "Combobox with search, single select, loading state. Uses Command + Popover.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Combobox/Combobox.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Combobox/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-command",
+        "button",
+        "popover",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:component",
+      "title": "Command",
+      "description": "Atomic Command palette wrapper. Wraps shadcn/ui Command.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Command/Command.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Command/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-command",
+        "utils"
+      ]
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:component",
+      "title": "ContextMenu",
+      "description": "Atomic ContextMenu wrapper. Wraps shadcn/ui ContextMenu.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/ContextMenu/ContextMenu.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/ContextMenu/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-context-menu"
+      ]
+    },
+    {
+      "name": "copyable-link",
+      "type": "registry:component",
+      "title": "CopyableLink",
+      "description": "Link with copy-to-clipboard functionality and tooltip feedback.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/CopyableLink/CopyableLink.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/CopyableLink/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "tooltip",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "copyable-text",
+      "type": "registry:component",
+      "title": "CopyableText",
+      "description": "Text with copy-to-clipboard functionality and tooltip feedback.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/CopyableText/CopyableText.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/CopyableText/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "tooltip",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "dash",
+      "type": "registry:component",
+      "title": "Dash",
+      "description": "Em-dash placeholder for empty/null values with size variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Dash/Dash.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Dash/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:component",
+      "title": "DatePicker",
+      "description": "Date picker with calendar popup, manual input, format validation.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/DatePicker/DatePicker.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/DatePicker/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-calendar",
+        "button",
+        "popover",
+        "utils"
+      ],
+      "dependencies": [
+        "date-fns"
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:component",
+      "title": "Dialog",
+      "description": "Atomic Dialog compound component with typed props and ref as prop. Wraps shadcn/ui Dialog.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Dialog/dialog.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Dialog/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-dialog"
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:component",
+      "title": "Drawer",
+      "description": "Atomic Drawer with size and position variants. Wraps shadcn/ui Drawer.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Drawer/Drawer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Drawer/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-drawer",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:component",
+      "title": "DropdownMenu",
+      "description": "Atomic DropdownMenu wrapper. Wraps shadcn/ui DropdownMenu.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/DropdownMenu/DropdownMenu.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/DropdownMenu/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-dropdown-menu"
+      ]
+    },
+    {
+      "name": "entity-icon",
+      "type": "registry:component",
+      "title": "EntityIcon",
+      "description": "Icon component that maps entity types to Lucide icons with size variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/EntityIcon/EntityIcon.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/EntityIcon/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "entities",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "form",
+      "type": "registry:component",
+      "title": "Form",
+      "description": "Atomic Form wrapper for React Hook Form. Wraps shadcn/ui Form.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Form/Form.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Form/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-form"
+      ]
+    },
+    {
+      "name": "full-screen-spinner",
+      "type": "registry:component",
+      "title": "FullScreenSpinner",
+      "description": "Full-screen loading overlay with spinner and context provider.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/FullScreenSpinner/FullScreenSpinnerContext.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/FullScreenSpinner/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "spinner",
+        "utils"
+      ]
+    },
+    {
+      "name": "grid-thumbnail",
+      "type": "registry:component",
+      "title": "GridThumbnail",
+      "description": "Grid thumbnail image component with fallback and loading states.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/GridThumbnail/GridThumbnail.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/GridThumbnail/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "highlight",
+      "type": "registry:component",
+      "title": "Highlight",
+      "description": "Text highlight component for search result matching.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Highlight/Highlight.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Highlight/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:component",
+      "title": "HoverCard",
+      "description": "Atomic HoverCard with variants. Wraps shadcn/ui HoverCard.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/HoverCard/HoverCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/HoverCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-hover-card",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:component",
+      "title": "Input",
+      "description": "Atomic Input with startIcon, endIcon, clearable, error state, CVA variants. Wraps shadcn/ui Input.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Input/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Input/input.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-button",
+        "ui-input",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:component",
+      "title": "Kbd",
+      "description": "Atomic Kbd (keyboard shortcut) with size variants. Wraps shadcn/ui Kbd.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Kbd/Kbd.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Kbd/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-kbd",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:component",
+      "title": "Label",
+      "description": "Atomic Label with size, error, required/optional indicators. Wraps shadcn/ui Label.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Label/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Label/label.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-label",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "menubar",
+      "type": "registry:component",
+      "title": "Menubar",
+      "description": "Atomic Menubar wrapper. Wraps shadcn/ui Menubar.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Menubar/Menubar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Menubar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-menubar"
+      ]
+    },
+    {
+      "name": "multi-select-combobox",
+      "type": "registry:component",
+      "title": "MultiSelectCombobox",
+      "description": "Multi-select combobox with badges, search, and remove functionality.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/MultiSelectCombobox/MultiSelectCombobox.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/MultiSelectCombobox/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-command",
+        "button",
+        "badge",
+        "popover",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:component",
+      "title": "Pagination",
+      "description": "Atomic Pagination with size variants and page navigation. Wraps shadcn/ui Pagination.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Pagination/Pagination.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Pagination/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-button",
+        "ui-pagination",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:component",
+      "title": "Popover",
+      "description": "Atomic Popover with variants. Wraps shadcn/ui Popover.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Popover/Popover.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Popover/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-popover",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:component",
+      "title": "Progress",
+      "description": "Atomic Progress bar with color and size variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Progress/Progress.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Progress/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-progress",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:component",
+      "title": "RadioGroup",
+      "description": "Atomic RadioGroup with label integration and size variants. Wraps shadcn/ui RadioGroup.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/RadioGroup/RadioGroup.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/RadioGroup/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-radio-group",
+        "label",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:component",
+      "title": "Resizable",
+      "description": "Atomic Resizable panels wrapper. Wraps shadcn/ui Resizable.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Resizable/Resizable.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Resizable/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-resizable"
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:component",
+      "title": "ScrollArea",
+      "description": "Atomic ScrollArea with size and overflow variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/ScrollArea/ScrollArea.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/ScrollArea/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-scroll-area",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:component",
+      "title": "Select",
+      "description": "Atomic Select with options/groups API, size/error variants. Wraps shadcn/ui Select.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Select/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Select/select.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-select",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:component",
+      "title": "Separator",
+      "description": "Atomic Separator with variant (muted, accent, dashed) and spacing. Wraps shadcn/ui Separator.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Separator/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Separator/separator.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-separator",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:component",
+      "title": "Sheet",
+      "description": "Atomic Sheet with size variants. Wraps shadcn/ui Sheet.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Sheet/Sheet.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Sheet/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-sheet",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:component",
+      "title": "Skeleton",
+      "description": "Atomic Skeleton with variant (text, circle, avatar, button, card), multi-line support.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Skeleton/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Skeleton/skeleton.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:component",
+      "title": "Slider",
+      "description": "Atomic Slider with size variants. Wraps shadcn/ui Slider.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Slider/Slider.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Slider/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-slider",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "sparkline-chart",
+      "type": "registry:component",
+      "title": "SparklineChart",
+      "description": "Mini sparkline chart for inline data visualization with trend indicators.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/SparklineChart/SparklineChart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/SparklineChart/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "dash",
+        "utils"
+      ],
+      "dependencies": [
+        "recharts",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:component",
+      "title": "Spinner",
+      "description": "Atomic Spinner with color variants, sizes, SpinnerOverlay for loading states. Wraps shadcn/ui Spinner.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Spinner/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Spinner/spinner.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-spinner",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:component",
+      "title": "Switch",
+      "description": "Atomic Switch with size variants. Wraps shadcn/ui Switch.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Switch/Switch.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Switch/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-switch",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:component",
+      "title": "Table",
+      "description": "Atomic Table with density variants. Wraps shadcn/ui Table.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Table/Table.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Table/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-table",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:component",
+      "title": "Tabs",
+      "description": "Atomic Tabs with variant (default, pills, underline), size, context-based variant propagation. Wraps shadcn/ui Tabs.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Tabs/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Tabs/tabs.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-tabs",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:component",
+      "title": "Textarea",
+      "description": "Atomic Textarea with error and size variants. Wraps shadcn/ui Textarea.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Textarea/Textarea.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Textarea/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-textarea",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:component",
+      "title": "Toast",
+      "description": "Atomic Toast with custom styling and helper functions. Wraps sonner.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Toast/Toast.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Toast/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-sonner"
+      ],
+      "dependencies": [
+        "sonner",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:component",
+      "title": "Toggle",
+      "description": "Atomic Toggle wrapper. Wraps shadcn/ui Toggle.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Toggle/Toggle.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Toggle/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-toggle"
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:component",
+      "title": "ToggleGroup",
+      "description": "Atomic ToggleGroup wrapper. Wraps shadcn/ui ToggleGroup.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/ToggleGroup/ToggleGroup.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/ToggleGroup/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-toggle",
+        "ui-toggle-group"
+      ],
+      "dependencies": [
+        "@radix-ui/react-toggle-group"
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:component",
+      "title": "Tooltip",
+      "description": "Atomic Tooltip with simplified API, variant (info, warning, error). Wraps shadcn/ui Tooltip.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Tooltip/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Tooltip/tooltip.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-tooltip",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "access-denied",
+      "type": "registry:component",
+      "title": "AccessDenied",
+      "description": "Access denied page with icon and navigation button.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/AccessDenied/AccessDenied.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/AccessDenied/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "alert-box",
+      "type": "registry:component",
+      "title": "AlertBox",
+      "description": "Alert box with icon, title, description and optional action button.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/AlertBox/AlertBox.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/AlertBox/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "alert",
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "confirmable-switch",
+      "type": "registry:component",
+      "title": "ConfirmableSwitch",
+      "description": "Switch with confirmation dialog before state change.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ConfirmableSwitch/ConfirmableSwitch.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ConfirmableSwitch/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "switch",
+        "label",
+        "alert-dialog",
+        "utils"
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:component",
+      "title": "CopyButton",
+      "description": "Copy-to-clipboard button with success feedback.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CopyButton/CopyButton.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CopyButton/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority",
+        "sonner"
+      ]
+    },
+    {
+      "name": "data-display",
+      "type": "registry:component",
+      "title": "DataDisplay",
+      "description": "Key-value data display with copy, link, badge, and HTML content support.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/DataDisplay/DataDisplay.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/DataDisplay/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "badge",
+        "copy-button",
+        "html-utils",
+        "utils"
+      ],
+      "dependencies": [
+        "html-react-parser",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "dual-value-cell",
+      "type": "registry:component",
+      "title": "DualValueCell",
+      "description": "Table cell displaying two values (primary/secondary) with dash fallback.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/DualValueCell/DualValueCell.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/DualValueCell/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "dash",
+        "utils"
+      ]
+    },
+    {
+      "name": "file-dropzone",
+      "type": "registry:component",
+      "title": "FileDropzone",
+      "description": "File upload dropzone with drag-and-drop, preview, and validation.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/FileDropzone/FileDropzone.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/FileDropzone/dropzoneUtils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/FileDropzone/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "react-dropzone",
+        "react-hook-form"
+      ]
+    },
+    {
+      "name": "filter-chip",
+      "type": "registry:component",
+      "title": "FilterChip",
+      "description": "Removable filter chip with icon and close button.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/FilterChip/FilterChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/FilterChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "form-field",
+      "type": "registry:component",
+      "title": "FormField",
+      "description": "Form field wrapper with label, error message, and description.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/FormField/FormField.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/FormField/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "label",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "icon-tabs",
+      "type": "registry:component",
+      "title": "IconTabs",
+      "description": "Tabs with icon + count badge for entity-based navigation.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/IconTabs/IconTabs.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/IconTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "badge",
+        "entity-icon",
+        "tabs",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "image",
+      "type": "registry:component",
+      "title": "Image",
+      "description": "Image component with loading skeleton and error fallback.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/Image/Image.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/Image/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "skeleton",
+        "utils"
+      ]
+    },
+    {
+      "name": "info-card",
+      "type": "registry:component",
+      "title": "InfoCard",
+      "description": "Information card with header actions, edit mode, and expandable content.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/InfoCard/InfoCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/InfoCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "spinner",
+        "button",
+        "input",
+        "popover",
+        "dialog",
+        "scroll-area",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "info-card-grid",
+      "type": "registry:component",
+      "title": "InfoCardGrid",
+      "description": "Responsive grid layout for InfoCard components.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/InfoCardGrid/InfoCardGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/InfoCardGrid/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "info-chip",
+      "type": "registry:component",
+      "title": "InfoChip",
+      "description": "Compact info chip with popover detail on click.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/InfoChip/InfoChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/InfoChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "popover",
+        "entities",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "label-boolean",
+      "type": "registry:component",
+      "title": "LabelBoolean",
+      "description": "Label with boolean indicator (check/x icon).",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/LabelBoolean/LabelBoolean.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/LabelBoolean/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "label-value",
+      "type": "registry:component",
+      "title": "LabelValue",
+      "description": "Label-value pair display with dash fallback for empty values.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/LabelValue/LabelValue.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/LabelValue/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "dash",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "link-with-icon",
+      "type": "registry:component",
+      "title": "LinkWithIcon",
+      "description": "Link with external icon and copy functionality.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/LinkWithIcon/LinkWithIcon.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/LinkWithIcon/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "navigation-controls",
+      "type": "registry:component",
+      "title": "NavigationControls",
+      "description": "Previous/next navigation controls with keyboard shortcuts.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/NavigationControls/NavigationControls.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/NavigationControls/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-bar",
+      "type": "registry:component",
+      "title": "SearchBar",
+      "description": "Search bar with entity filter, keyboard shortcuts, and loading state.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchBar/SearchBar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchBar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "entity-icon",
+        "input",
+        "kbd",
+        "spinner",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-chip",
+      "type": "registry:component",
+      "title": "SearchChip",
+      "description": "Search filter chip with entity icon and remove action.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchChip/SearchChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "entity-icon",
+        "entities",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-empty-state",
+      "type": "registry:component",
+      "title": "SearchEmptyState",
+      "description": "Empty state display for search results with suggestions.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchEmptyState/SearchEmptyState.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchEmptyState/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-filter-chips",
+      "type": "registry:component",
+      "title": "SearchFilterChips",
+      "description": "Search filter chips bar with entity type filtering.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchFilterChips/SearchFilterChips.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchFilterChips/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "entity-icon",
+        "search-chip",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-result-group",
+      "type": "registry:component",
+      "title": "SearchResultGroup",
+      "description": "Grouped search results with entity type header and show-more.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchResultGroup/SearchResultGroup.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchResultGroup/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "separator",
+        "entity-icon",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-result-item",
+      "type": "registry:component",
+      "title": "SearchResultItem",
+      "description": "Individual search result item with icon, highlight, and metadata.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchResultItem/SearchResultItem.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchResultItem/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "badge",
+        "entity-icon",
+        "highlight",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "search-results",
+      "type": "registry:component",
+      "title": "SearchResults",
+      "description": "Search results container with keyboard navigation and loading state.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchResults/SearchResults.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchResults/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "kbd",
+        "separator",
+        "spinner",
+        "entity-icon",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "select-field",
+      "type": "registry:component",
+      "title": "SelectField",
+      "description": "Select field with label, error state, and loading indicator.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SelectField/SelectField.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SelectField/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "label",
+        "select",
+        "spinner",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "switch-field",
+      "type": "registry:component",
+      "title": "SwitchField",
+      "description": "Switch with label and optional description.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SwitchField/SwitchField.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SwitchField/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "label",
+        "switch",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "theme-toggle",
+      "type": "registry:component",
+      "title": "ThemeToggle",
+      "description": "Dark/light mode toggle button with tooltip.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ThemeToggle/ThemeToggle.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ThemeToggle/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "tooltip",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority",
+        "next-themes"
+      ]
+    },
+    {
+      "name": "ui-input-otp",
+      "type": "registry:component",
+      "title": "InputOTP (Base)",
+      "description": "shadcn/ui input-otp base component for OTP input fields.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "input-otp",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/input-otp.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ui-chart",
+      "type": "registry:component",
+      "title": "Chart (Base)",
+      "description": "shadcn/ui chart base component - Recharts wrapper with theme context.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "recharts"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "quick-info-cell",
+      "type": "registry:component",
+      "title": "QuickInfoCell",
+      "description": "Key-value layout cell with header/value areas and size variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/QuickInfoCell/QuickInfoCell.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/QuickInfoCell/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "multi-value-cell",
+      "type": "registry:component",
+      "title": "MultiValueCell",
+      "description": "Primary/secondary value display for table cells with stacked and inline variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/MultiValueCell/MultiValueCell.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/MultiValueCell/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "warning-badge",
+      "type": "registry:component",
+      "title": "WarningBadge",
+      "description": "Conditional warning badge with AlertTriangle icon and Dash fallback.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/WarningBadge/WarningBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/WarningBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "badge",
+        "dash"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "yoy-change-badge",
+      "type": "registry:component",
+      "title": "YoyChangeBadge",
+      "description": "Year-over-year change badge with trend arrows, positiveIsBad support, and neutral threshold.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/YoyChangeBadge/YoyChangeBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/YoyChangeBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "tooltip-stat-item",
+      "type": "registry:component",
+      "title": "TooltipStatItem",
+      "description": "Stat display with value, label, optional badge and tooltip. Color variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/TooltipStatItem/TooltipStatItem.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/TooltipStatItem/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "tooltip",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "page-skeleton",
+      "type": "registry:component",
+      "title": "PageSkeleton",
+      "description": "Full-page skeleton variants (dashboard, list, detail, grid) for loading states.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/PageSkeleton/PageSkeleton.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/PageSkeleton/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "skeleton",
+        "utils"
+      ]
+    },
+    {
+      "name": "container",
+      "type": "registry:component",
+      "title": "Container",
+      "description": "Responsive container with size variants (sm-xl, 2xl, 7xl, full) and auto padding.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Container/Container.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Container/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "stack",
+      "type": "registry:component",
+      "title": "Stack",
+      "description": "Vertical flex layout with gap variants (xs-xl) and alignment options.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Stack/Stack.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Stack/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "typography",
+      "type": "registry:component",
+      "title": "Typography",
+      "description": "Polymorphic text component (h1-h4, p, lead, muted, blockquote) with CVA variants.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/Typography/Typography.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/Typography/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "use-debounced-value",
+      "type": "registry:hook",
+      "title": "useDebouncedValue Hook",
+      "description": "Standard debounce hook for any value with configurable delay.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-debounced-value.ts",
+          "type": "registry:file",
+          "target": "src/hooks/use-debounced-value.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-focus-trap",
+      "type": "registry:hook",
+      "title": "useFocusTrap Hook",
+      "description": "A11y focus trap for modals - traps Tab/Shift+Tab within container.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-focus-trap.ts",
+          "type": "registry:file",
+          "target": "src/hooks/use-focus-trap.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-media-query",
+      "type": "registry:hook",
+      "title": "useMediaQuery Hook",
+      "description": "window.matchMedia() wrapper with SSR safety.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-media-query.tsx",
+          "type": "registry:file",
+          "target": "src/hooks/use-media-query.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-abort-controller",
+      "type": "registry:hook",
+      "title": "useAbortController Hook",
+      "description": "Fetch cancellation management with auto-reset AbortController.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-abort-controller.tsx",
+          "type": "registry:file",
+          "target": "src/hooks/use-abort-controller.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-horizontal-overflow",
+      "type": "registry:hook",
+      "title": "useHorizontalOverflow Hook",
+      "description": "Scroll overflow detection (left/right) for horizontal scroll containers.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-horizontal-overflow.tsx",
+          "type": "registry:file",
+          "target": "src/hooks/use-horizontal-overflow.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-responsive",
+      "type": "registry:hook",
+      "title": "useResponsive Hook",
+      "description": "isMobile/isDesktop flags based on Tailwind lg breakpoint (1024px).",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-responsive.tsx",
+          "type": "registry:file",
+          "target": "src/hooks/use-responsive.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-local-storage",
+      "type": "registry:hook",
+      "title": "useLocalStorage Hook",
+      "description": "Type-safe localStorage with cross-tab sync, SSR safety, and custom serializers.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/use-local-storage.ts",
+          "type": "registry:file",
+          "target": "src/hooks/use-local-storage.ts"
+        }
+      ]
+    }
+  ]
+}

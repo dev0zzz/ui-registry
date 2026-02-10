@@ -1,0 +1,282 @@
+/**
+ * DESIGN SYSTEM - DESIGN TOKENS
+ * =====================================
+ *
+ * CSS Custom Properties (Design Tokens)
+ * for consistent styling values across the design system.
+ */
+
+:root {
+  /* =====================================================
+   * SPACING TOKENS - Semantic Scale (4px Grid)
+   * ===================================================== */
+
+  /* Atomic spacing values */
+  --space-0: 0;
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+
+  /* Semantic spacing values */
+  --space-component: var(--space-2);      /* 8px - spacing between related elements */
+  --space-element: var(--space-3);        /* 12px - spacing between elements */
+  --space-section: var(--space-6);        /* 24px - spacing between sections */
+  --space-page: var(--space-8);           /* 32px - page-level spacing */
+
+  /* Component-specific spacing */
+  --space-card-padding: var(--space-4);   /* 16px */
+  --space-card-gap: var(--space-2);       /* 8px */
+  --space-input-x: var(--space-3);        /* 12px */
+  --space-input-y: var(--space-2);        /* 8px */
+  --space-button-x: var(--space-4);       /* 16px */
+  --space-button-y: var(--space-2);       /* 8px */
+
+  /* =====================================================
+   * ANIMATION TOKENS
+   * ===================================================== */
+
+  /* Durations */
+  --duration-instant: 0ms;
+  --duration-fastest: 50ms;
+  --duration-fast: 100ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+  --duration-slower: 400ms;
+  --duration-slowest: 500ms;
+
+  /* Easing Functions */
+  --ease-linear: linear;
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Premium Easing */
+  --ease-in-cubic: cubic-bezier(0.32, 0, 0.67, 0);
+  --ease-out-cubic: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-in-out-cubic: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in-quart: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-in-expo: cubic-bezier(0.95, 0.05, 0.795, 0.035);
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+
+  /* Spring-like Easing */
+  --ease-bounce: cubic-bezier(0.68, -0.6, 0.32, 1.6);
+  --ease-elastic: cubic-bezier(0.68, -0.55, 0.27, 1.55);
+
+  /* Semantic Transitions */
+  --transition-instant: var(--duration-instant);
+  --transition-fast: var(--duration-fast) var(--ease-out-cubic);
+  --transition-base: var(--duration-normal) var(--ease-out-cubic);
+  --transition-slow: var(--duration-slow) var(--ease-out-quart);
+  --transition-color: var(--duration-fast) var(--ease-out);
+  --transition-transform: var(--duration-normal) var(--ease-out-quart);
+  --transition-opacity: var(--duration-normal) var(--ease-out);
+  --transition-shadow: var(--duration-normal) var(--ease-out);
+
+  /* =====================================================
+   * OPACITY TOKENS
+   * ===================================================== */
+
+  --opacity-0: 0;
+  --opacity-5: 0.05;
+  --opacity-10: 0.1;
+  --opacity-15: 0.15;
+  --opacity-20: 0.2;
+  --opacity-25: 0.25;
+  --opacity-30: 0.3;
+  --opacity-40: 0.4;
+  --opacity-50: 0.5;
+  --opacity-60: 0.6;
+  --opacity-70: 0.7;
+  --opacity-80: 0.8;
+  --opacity-90: 0.9;
+  --opacity-100: 1;
+
+  /* Semantic Opacity */
+  --opacity-disabled: var(--opacity-50);
+  --opacity-placeholder: var(--opacity-50);
+  --opacity-muted: var(--opacity-60);
+  --opacity-secondary: var(--opacity-70);
+  --opacity-hover-overlay: var(--opacity-5);
+  --opacity-active-overlay: var(--opacity-10);
+  --opacity-backdrop: var(--opacity-50);
+  --opacity-skeleton: var(--opacity-15);
+
+  /* =====================================================
+   * LINE HEIGHT TOKENS
+   * ===================================================== */
+
+  --leading-none: 1;
+  --leading-tight: 1.15;
+  --leading-snug: 1.25;
+  --leading-normal: 1.375;
+  --leading-relaxed: 1.5;
+  --leading-loose: 1.75;
+  --leading-spacious: 2;
+
+  /* =====================================================
+   * LETTER SPACING TOKENS
+   * ===================================================== */
+
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+
+  /* =====================================================
+   * COMPONENT TOKENS - Buttons
+   * ===================================================== */
+
+  --btn-height-xs: 1.5rem;    /* 24px */
+  --btn-height-sm: 2rem;      /* 32px */
+  --btn-height-md: 2.5rem;    /* 40px */
+  --btn-height-lg: 3rem;      /* 48px */
+  --btn-height-xl: 3.5rem;    /* 56px */
+  --btn-min-width: 4rem;      /* 64px */
+  --btn-icon-size-sm: 1rem;   /* 16px */
+  --btn-icon-size-md: 1.25rem;/* 20px */
+  --btn-icon-size-lg: 1.5rem; /* 24px */
+
+  /* =====================================================
+   * COMPONENT TOKENS - Inputs
+   * ===================================================== */
+
+  --input-height-sm: 2rem;    /* 32px */
+  --input-height-md: 2.5rem;  /* 40px */
+  --input-height-lg: 3rem;    /* 48px */
+  --input-min-width: 12rem;   /* 192px */
+
+  /* =====================================================
+   * COMPONENT TOKENS - Cards
+   * ===================================================== */
+
+  --card-padding-sm: var(--space-3);  /* 12px */
+  --card-padding-md: var(--space-4);  /* 16px */
+  --card-padding-lg: var(--space-6);  /* 24px */
+  --card-gap: var(--space-2);         /* 8px */
+  --card-header-gap: var(--space-3);  /* 12px */
+
+  /* =====================================================
+   * BORDER TOKENS
+   * ===================================================== */
+
+  --border-width-none: 0;
+  --border-width-thin: 1px;
+  --border-width-default: 1.5px;
+  --border-width-medium: 2px;
+  --border-width-thick: 3px;
+  --border-width-heavy: 4px;
+
+  /* =====================================================
+   * RADIUS TOKENS
+   * ===================================================== */
+
+  --radius-none: 0;
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-default: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+
+  /* =====================================================
+   * INTERACTION STATE TOKENS
+   * ===================================================== */
+
+  --state-hover-brightness: 1.05;
+  --state-active-brightness: 0.95;
+  --state-hover-scale: 1.02;
+  --state-active-scale: 0.98;
+
+  /* =====================================================
+   * FOCUS TOKENS
+   * ===================================================== */
+
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: #008CFF;
+  --focus-ring-style: solid;
+
+  /* =====================================================
+   * SHADOW TOKENS
+   * ===================================================== */
+
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+
+  /* =====================================================
+   * TOUCH TARGET TOKENS (WCAG 2.1 / Material Design)
+   * ===================================================== */
+
+  --touch-target-min: 2.75rem;        /* 44px - WCAG 2.1 minimum */
+  --touch-target-comfortable: 3rem;   /* 48px - Material Design comfortable */
+  --touch-target-spacing: 0.5rem;     /* 8px - minimum gap between targets */
+
+  /* =====================================================
+   * BREAKPOINT TOKENS (for JS usage)
+   * ===================================================== */
+
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  --breakpoint-3xl: 1700px;
+}
+
+/* =====================================================
+ * REDUCED MOTION - Token Overrides
+ * ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-instant: 0ms;
+    --duration-fastest: 0ms;
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+    --duration-slower: 0ms;
+    --duration-slowest: 0ms;
+
+    --transition-instant: 0ms;
+    --transition-fast: 0ms;
+    --transition-base: 0ms;
+    --transition-slow: 0ms;
+    --transition-color: 0ms;
+    --transition-transform: 0ms;
+    --transition-opacity: 0ms;
+    --transition-shadow: 0ms;
+  }
+}
+
+/* =====================================================
+ * DARK MODE OVERRIDES
+ * ===================================================== */
+
+.dark {
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.4);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+}
