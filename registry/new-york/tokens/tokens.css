@@ -2,11 +2,213 @@
  * DESIGN SYSTEM - DESIGN TOKENS
  * =====================================
  *
+ * Architecture: Primitives -> Semantics
+ * Color Format: OKLCH (perceptually uniform, modern standard)
+ * Naming: shadcn/ui compatible
+ *
  * CSS Custom Properties (Design Tokens)
  * for consistent styling values across the design system.
  */
 
 :root {
+  /* =====================================================
+   * PRIMITIVE COLOR TOKENS (OKLCH)
+   * Raw color values - use semantic tokens in components!
+   * Format: oklch(lightness chroma hue)
+   * ===================================================== */
+
+  /* Primary Blue */
+  --color-blue-50: oklch(0.97 0.02 250);   /* #E5F4FF */
+  --color-blue-100: oklch(0.91 0.06 250);  /* #B2DDFF */
+  --color-blue-300: oklch(0.75 0.14 250);  /* #47ACFF */
+  --color-blue-500: oklch(0.62 0.19 250);  /* #008CFF */
+  --color-blue-600: oklch(0.56 0.17 250);  /* #007EE5 */
+  --color-blue-700: oklch(0.50 0.15 250);  /* #0073D1 */
+
+  /* Gray Scale (neutral) */
+  --color-gray-50: oklch(0.98 0 0);   /* #FAFAFA */
+  --color-gray-100: oklch(0.96 0 0);  /* #F5F5F5 */
+  --color-gray-200: oklch(0.93 0 0);  /* #EEEEEE */
+  --color-gray-300: oklch(0.88 0 0);  /* #E0E0E0 */
+  --color-gray-400: oklch(0.75 0 0);  /* #BDBDBD */
+  --color-gray-500: oklch(0.65 0 0);  /* #9E9E9E */
+  --color-gray-600: oklch(0.50 0 0);  /* #757575 */
+  --color-gray-700: oklch(0.43 0 0);  /* #616161 */
+  --color-gray-800: oklch(0.32 0 0);  /* #424242 */
+  --color-gray-900: oklch(0.21 0 0);  /* #212121 */
+
+  /* Success Green */
+  --color-green-50: oklch(0.96 0.03 145);  /* #F0F9EC */
+  --color-green-500: oklch(0.72 0.16 145); /* #6ABF40 */
+  --color-green-700: oklch(0.55 0.12 145); /* #4A862D */
+
+  /* Warning Amber */
+  --color-amber-50: oklch(0.98 0.03 85);   /* #FFFBEB */
+  --color-amber-500: oklch(0.79 0.17 75);  /* #F59E0B */
+  --color-amber-700: oklch(0.60 0.14 55);  /* #B45309 */
+
+  /* Danger Red */
+  --color-red-50: oklch(0.96 0.02 25);     /* #FAF0F0 */
+  --color-red-500: oklch(0.55 0.15 25);    /* #BE3F3F */
+  --color-red-700: oklch(0.42 0.11 25);    /* #862D2D */
+
+  /* Violet/Purple */
+  --color-violet-50: oklch(0.96 0.03 290);  /* #F5F3FF */
+  --color-violet-500: oklch(0.55 0.15 290); /* #8B5CF6 */
+  --color-violet-700: oklch(0.45 0.12 290); /* #6D28D9 */
+
+  /* Brand Yellow */
+  --color-yellow-500: oklch(0.91 0.19 100); /* #FFDD00 */
+
+  /* White & Black */
+  --color-white: oklch(1 0 0);      /* #FFFFFF */
+  --color-black: oklch(0 0 0);      /* #000000 */
+
+  /* =====================================================
+   * LCH VALUES FOR TAILWIND <alpha-value> SUPPORT
+   * Format: L C H (without oklch wrapper)
+   * Usage: oklch(var(--color-xxx-lch) / <alpha-value>)
+   * ===================================================== */
+
+  /* Semantic LCH Values */
+  --color-primary-lch: 0.62 0.19 250;
+  --color-success-lch: 0.72 0.16 145;
+  --color-warning-lch: 0.79 0.17 75;
+  --color-destructive-lch: 0.55 0.15 25;
+  --color-violet-lch: 0.55 0.15 290;
+  --color-muted-lch: 0.93 0 0;
+  --color-rare-lch: 0.42 0.19 301;
+
+  /* Light Background Variants (for bg-xxx-light) */
+  --color-primary-light-lch: 0.97 0.02 250;
+  --color-success-light-lch: 0.96 0.03 145;
+  --color-warning-light-lch: 0.98 0.03 85;
+  --color-destructive-light-lch: 0.96 0.02 25;
+  --color-violet-light-lch: 0.96 0.03 290;
+  --color-rare-light-lch: 0.96 0.03 301;
+
+  /* Light-Foreground Tokens (darker text on -light backgrounds) */
+  --color-primary-light-foreground-lch: 0.45 0.18 250;
+  --color-success-light-foreground-lch: 0.40 0.15 145;
+  --color-warning-light-foreground-lch: 0.45 0.15 75;
+  --color-destructive-light-foreground-lch: 0.40 0.12 25;
+  --color-violet-light-foreground-lch: 0.40 0.14 290;
+  --color-rare-light-foreground-lch: 0.40 0.19 301;
+
+  /* =====================================================
+   * SEMANTIC COLOR TOKENS - Light Mode
+   * Use these in components!
+   * ===================================================== */
+
+  /* Background & Foreground */
+  --background: var(--color-gray-200);
+  --foreground: var(--color-gray-800);
+
+  /* Card */
+  --card: var(--color-white);
+  --card-foreground: var(--color-gray-800);
+
+  /* Popover */
+  --popover: var(--color-gray-50);
+  --popover-foreground: var(--color-gray-800);
+
+  /* Primary (Blue) */
+  --primary: var(--color-blue-500);
+  --primary-foreground: var(--color-white);
+
+  /* Secondary (Gray) */
+  --secondary: var(--color-gray-200);
+  --secondary-foreground: var(--color-gray-800);
+
+  /* Muted */
+  --muted: var(--color-gray-200);
+  --muted-foreground: var(--color-gray-500);
+
+  /* Accent */
+  --accent: var(--color-gray-200);
+  --accent-foreground: var(--color-gray-800);
+
+  /* Success (Green) */
+  --success: var(--color-green-500);
+  --success-foreground: var(--color-white);
+
+  /* Warning (Amber) */
+  --warning: var(--color-amber-500);
+  --warning-foreground: var(--color-white);
+
+  /* Destructive (Red) */
+  --destructive: var(--color-red-500);
+  --destructive-foreground: var(--color-white);
+
+  /* Violet */
+  --violet: var(--color-violet-500);
+  --violet-foreground: var(--color-white);
+
+  /* Spiral Brand - Light: black, Dark: yellow */
+  --spiral-brand: var(--color-gray-800);
+
+  /* Rare */
+  --rare: oklch(var(--color-rare-lch));
+  --rare-foreground: var(--color-white);
+
+  /* Border & Input */
+  --border: var(--color-gray-300);
+  --input: var(--color-gray-300);
+  --ring: var(--color-blue-500);
+
+  /* Shorthand for shadcn compatibility */
+  --radius: 0.5rem;
+
+  /* =====================================================
+   * METALLIC COLORS
+   * ===================================================== */
+
+  /* Metallic Primitives (OKLCH) */
+  --color-platinum-500: oklch(0.75 0.02 260);
+  --color-gold-500: oklch(0.75 0.15 85);
+  --color-silver-500: oklch(0.78 0.03 250);
+  --color-bronze-500: oklch(0.60 0.12 55);
+
+  /* Semantic Mappings */
+  --platinum: var(--color-platinum-500);
+  --platinum-foreground: oklch(0.25 0.02 260);
+
+  --gold: var(--color-gold-500);
+  --gold-foreground: oklch(0.25 0.05 85);
+
+  --silver: var(--color-silver-500);
+  --silver-foreground: oklch(0.25 0.02 250);
+
+  --bronze: var(--color-bronze-500);
+  --bronze-foreground: oklch(0.98 0.02 55);
+
+  /* Promoted Foreground */
+  --promoted-foreground: #FFDD00;
+
+  /* =====================================================
+   * TYPOGRAPHY TOKENS
+   * ===================================================== */
+
+  --font-sans: 'Work Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+
+  /* =====================================================
+   * Z-INDEX TOKENS
+   * ===================================================== */
+
+  --z-base: 1;
+  --z-dropdown: 1000;
+  --z-sticky: 1100;
+  --z-modal: 1300;
+  --z-popover: 1400;
+  --z-toast: 1500;
+
   /* =====================================================
    * SPACING TOKENS - Semantic Scale (4px Grid)
    * ===================================================== */
@@ -269,14 +471,81 @@
 }
 
 /* =====================================================
- * DARK MODE OVERRIDES
+ * DARK MODE
+ * Semantic tokens remapped to dark primitives
  * ===================================================== */
 
 .dark {
+  /* Dark Mode LCH Base Variants */
+  --color-muted-lch: 0.43 0 0;
+
+  /* Dark Mode LCH Light Variants */
+  --color-primary-light-lch: 0.22 0.08 250;
+  --color-success-light-lch: 0.22 0.10 145;
+  --color-warning-light-lch: 0.25 0.10 75;
+  --color-destructive-light-lch: 0.22 0.08 25;
+  --color-violet-light-lch: 0.22 0.08 290;
+  --color-rare-light-lch: 0.22 0.10 301;
+
+  /* Light-Foreground Tokens - Text on -light backgrounds */
+  --color-primary-light-foreground-lch: 0.75 0.15 250;
+  --color-success-light-foreground-lch: 0.75 0.18 145;
+  --color-warning-light-foreground-lch: 0.80 0.18 75;
+  --color-destructive-light-foreground-lch: 0.75 0.12 25;
+  --color-violet-light-foreground-lch: 0.75 0.15 290;
+  --color-rare-light-foreground-lch: 0.75 0.19 301;
+
+  --background: var(--color-gray-800);
+  --foreground: var(--color-gray-200);
+
+  --card: var(--color-gray-900);
+  --card-foreground: var(--color-gray-200);
+
+  --popover: var(--color-gray-900);
+  --popover-foreground: var(--color-gray-200);
+
+  --primary: var(--color-blue-300);
+  --primary-foreground: var(--color-gray-900);
+
+  --secondary: var(--color-gray-700);
+  --secondary-foreground: var(--color-gray-200);
+
+  --muted: var(--color-gray-700);
+  --muted-foreground: var(--color-gray-400);
+
+  --accent: var(--color-gray-700);
+  --accent-foreground: var(--color-gray-200);
+
+  --success: var(--color-green-500);
+  --success-foreground: var(--color-gray-900);
+
+  --warning: var(--color-amber-500);
+  --warning-foreground: var(--color-gray-900);
+
+  --destructive: var(--color-red-500);
+  --destructive-foreground: var(--color-gray-200);
+
+  --violet: var(--color-violet-500);
+  --violet-foreground: var(--color-gray-200);
+
+  /* Spiral Brand - Dark: yellow */
+  --spiral-brand: var(--color-yellow-500);
+
+  --rare: oklch(var(--color-rare-lch));
+  --rare-foreground: var(--color-gray-200);
+
+  --border: var(--color-gray-600);
+  --input: var(--color-gray-600);
+  --ring: var(--color-blue-300);
+
+  /* Shadow overrides */
   --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.3);
   --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
   --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
   --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
   --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.4);
   --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+
+  /* Promoted Foreground - stays yellow in dark mode */
+  --promoted-foreground: #FFDD00;
 }

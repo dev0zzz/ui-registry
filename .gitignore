@@ -5,3 +5,13 @@ dist/
 public/r/
 *.tsbuildinfo
 .env*
+
+*storybook.log
+storybook-static
+
+# Storybook symlinks for @/ alias resolution
+/lib
+/hooks
+/types
+/components
+debug-storybook.log

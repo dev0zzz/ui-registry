@@ -1,6 +1,364 @@
+@import '../registry/new-york/tokens/tokens.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* =====================================================
+ * ACCESSIBILITY - REDUCED MOTION
+ * ===================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Spinner is essential feedback - do NOT disable (WCAG 2.1) */
+  .animate-spin {
+    animation-duration: 1s !important;
+    animation-iteration-count: infinite !important;
+  }
+}
+
+html {
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+
+  /* =====================================================
+   * FLUID TYPOGRAPHY - Responsive Headings (clamp-based)
+   * Scales smoothly between 320px and 1280px viewport.
+   * rem-based for user-zoom compatibility (WCAG).
+   * ===================================================== */
+  --font-fluid-h1: clamp(1.25rem, 1.125rem + 0.5vw, 1.5rem);     /* 20px -> 24px */
+  --font-fluid-h2: clamp(1.125rem, 1rem + 0.4vw, 1.375rem);      /* 18px -> 22px */
+  --font-fluid-h3: clamp(1rem, 0.9375rem + 0.25vw, 1.125rem);    /* 16px -> 18px */
+  --font-fluid-hero: clamp(1.375rem, 1.25rem + 0.6vw, 1.75rem);  /* 22px -> 28px */
+}
+
+/* =====================================================
+ * TYPOGRAPHY COMPOSITION CLASSES
+ * ===================================================== */
+@layer components {
+  /* Headings - Fluid Typography */
+  .heading-1 {
+    @apply text-fluid-h1 font-semibold tracking-tight;
+  }
+  .heading-2 {
+    @apply text-fluid-h2 font-semibold;
+  }
+  .heading-3 {
+    @apply text-fluid-h3 font-semibold;
+  }
+
+  /* Data Values - tabular-nums for alignment */
+  .text-data {
+    @apply text-sm font-semibold tabular-nums text-foreground;
+  }
+  .text-data-lg {
+    @apply text-base font-semibold tabular-nums text-foreground;
+  }
+
+  /* Data color variants */
+  .text-data-primary {
+    @apply text-base font-semibold tabular-nums text-primary;
+  }
+  .text-data-success {
+    @apply text-base font-semibold tabular-nums text-success;
+  }
+  .text-data-warning {
+    @apply text-base font-semibold tabular-nums text-warning;
+  }
+  .text-data-danger {
+    @apply text-base font-semibold tabular-nums text-destructive;
+  }
+  .text-data-muted {
+    @apply text-base font-semibold tabular-nums text-muted-foreground;
+  }
+  .text-data-inactive {
+    @apply text-sm font-semibold tabular-nums text-muted-foreground;
+  }
+
+  /* Hint text */
+  .text-hint {
+    @apply text-[10px] text-muted-foreground leading-tight;
+  }
+}
+
+/* =====================================================
+ * ANIMATION UTILITIES
+ * ===================================================== */
+@layer utilities {
+  /* Fade Animations */
+  .animate-fade-in {
+    animation: fadeIn var(--duration-normal, 200ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+  .animate-fade-out {
+    animation: fadeOut var(--duration-normal, 200ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+
+  /* Slide Animations */
+  .animate-slide-up {
+    animation: slideUp var(--duration-normal, 200ms) var(--ease-out-quart, cubic-bezier(0.25, 1, 0.5, 1));
+  }
+  .animate-slide-down {
+    animation: slideDown var(--duration-normal, 200ms) var(--ease-out-quart, cubic-bezier(0.25, 1, 0.5, 1));
+  }
+
+  /* Scale Animations */
+  .animate-scale-in {
+    animation: scaleIn var(--duration-fast, 100ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+  .animate-scale-out {
+    animation: scaleOut var(--duration-fast, 100ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+
+  /* Combined Animations */
+  .animate-fade-slide-up {
+    animation: fadeSlideUp var(--duration-normal, 200ms) var(--ease-out-quart, cubic-bezier(0.25, 1, 0.5, 1));
+  }
+  .animate-fade-scale-in {
+    animation: fadeScaleIn var(--duration-fast, 100ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+
+  /* Skeleton Loading */
+  .animate-skeleton {
+    animation: skeleton 1.5s var(--ease-in-out, ease-in-out) infinite;
+  }
+
+  /* Looping Animations */
+  .animate-bounce {
+    animation: bounce 1s infinite;
+  }
+  .animate-pulse {
+    animation: pulse 2s var(--ease-in-out, ease-in-out) infinite;
+  }
+  .animate-ping {
+    animation: ping 1s var(--ease-in-out, ease-in-out) infinite;
+  }
+  .animate-spin {
+    animation: spin 1s linear infinite;
+    will-change: transform;
+  }
+
+  /* Attention Animations */
+  .animate-shake {
+    animation: shake 0.5s var(--ease-in-out, ease-in-out);
+  }
+  .animate-wiggle {
+    animation: wiggle 1s var(--ease-in-out, ease-in-out) infinite;
+  }
+
+  /* Directional Slide */
+  .animate-slide-in-right {
+    animation: slideInRight var(--duration-normal, 200ms) var(--ease-out-quart, cubic-bezier(0.25, 1, 0.5, 1));
+  }
+
+  /* Zoom Animations */
+  .animate-zoom-in {
+    animation: zoomIn var(--duration-fast, 100ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+  .animate-zoom-out {
+    animation: zoomOut var(--duration-fast, 100ms) var(--ease-out-cubic, cubic-bezier(0.33, 1, 0.68, 1));
+  }
+}
+
+/* Keyframe Definitions */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(8px); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-8px); }
+  to { transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); }
+  to { transform: scale(1); }
+}
+
+@keyframes scaleOut {
+  from { transform: scale(1); }
+  to { transform: scale(0.95); }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes skeleton {
+  0% { opacity: var(--opacity-skeleton, 0.15); }
+  50% { opacity: calc(var(--opacity-skeleton, 0.15) * 2); }
+  100% { opacity: var(--opacity-skeleton, 0.15); }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg) translateZ(0); }
+  to { transform: rotate(360deg) translateZ(0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes zoomOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+/* =====================================================
+ * TOUCH TARGET UTILITIES (WCAG 2.1 Compliance)
+ * ===================================================== */
+@layer utilities {
+  .touch-target {
+    min-width: var(--touch-target-min, 2.75rem);
+    min-height: var(--touch-target-min, 2.75rem);
+  }
+  .touch-target-comfortable {
+    min-width: var(--touch-target-comfortable, 3rem);
+    min-height: var(--touch-target-comfortable, 3rem);
+  }
+  .touch-target-extended {
+    position: relative;
+  }
+  .touch-target-extended::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: var(--touch-target-min, 2.75rem);
+    min-height: var(--touch-target-min, 2.75rem);
+  }
+}
+
+/* =====================================================
+ * SCROLLBAR HIDE & BASE STYLES
+ * ===================================================== */
+@layer base {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  :root {
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Chart Colors */
+    --color-chart-blue: #0079DB;
+    --color-chart-cyan: #3bb8d5;
+    --color-chart-teal: #00bf9c;
+  }
+
+  .dark {
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Chart Colors (dark mode) */
+    --color-chart-blue: #33A3FF;
+    --color-chart-cyan: #5cc9e2;
+    --color-chart-teal: #2dd4b7;
+  }
+}
 
 @layer base {
   * {

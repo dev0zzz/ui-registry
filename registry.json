@@ -3137,6 +3137,24 @@
           "target": "src/hooks/use-local-storage.ts"
         }
       ]
+    },
+    {
+      "name": "ui-navigation-menu",
+      "type": "registry:component",
+      "title": "Navigation Menu (Base)",
+      "description": "shadcn/ui navigation menu base component.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "@radix-ui/react-navigation-menu"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/navigation-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
