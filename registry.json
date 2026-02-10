@@ -3155,6 +3155,321 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "status-badge-group",
+      "type": "registry:component",
+      "title": "StatusBadgeGroup",
+      "description": "Composable badge group with linked badges, block-reason popovers, and status indicators.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/StatusBadgeGroup/StatusBadgeGroup.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/StatusBadgeGroup/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "badge",
+        "popover",
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "quick-info-bar",
+      "type": "registry:component",
+      "title": "QuickInfoBar",
+      "description": "Horizontal info bar with CVA variants for layout (horizontal/wrap) and color (default/highlight/success/warning/muted).",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/QuickInfoBar/QuickInfoBar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/QuickInfoBar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "notification-bell",
+      "type": "registry:component",
+      "title": "NotificationBell",
+      "description": "Bell icon with badge count, drawer panel for grouped notifications with mark-as-read and clear actions.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/NotificationBell/NotificationBell.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/NotificationBell/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "badge",
+        "spinner",
+        "avatar",
+        "scroll-area",
+        "separator",
+        "drawer",
+        "tooltip",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "editable-note-card",
+      "type": "registry:component",
+      "title": "EditableNoteCard",
+      "description": "Card with inline note editing, confirmation dialog, loading state, and empty state placeholder.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EditableNoteCard/EditableNoteCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EditableNoteCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "card",
+        "dialog",
+        "spinner",
+        "textarea",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "phone-input",
+      "type": "registry:component",
+      "title": "PhoneInput",
+      "description": "Phone number input with country code selector, dial code display, and built-in country list.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/PhoneInput/PhoneInput.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/PhoneInput/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "input",
+        "select",
+        "label",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "mobile-sheet",
+      "type": "registry:component",
+      "title": "MobileSheet",
+      "description": "Generic mobile sheet wrapper with header, close button, and children slot. Generalised from MobileSearchSheet.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/MobileSheet/MobileSheet.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/MobileSheet/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "sheet",
+        "button",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ]
+    },
+    {
+      "name": "entity-detail-header",
+      "type": "registry:component",
+      "title": "EntityDetailHeader",
+      "description": "Slot-based entity detail header with image, title, actions, and status sections. CVA variants for size and visual style.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/EntityDetailHeader/EntityDetailHeader.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EntityDetailHeader/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "page-subheader",
+      "type": "registry:component",
+      "title": "PageSubheader",
+      "description": "Secondary header bar with tabs, toolbar, and actions slots. CVA variants for default/compact size.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/PageSubheader/PageSubheader.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/PageSubheader/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "icon-tabs",
+        "utils"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "page-header",
+      "type": "registry:component",
+      "title": "PageHeader",
+      "description": "Primary page header with breadcrumbs, navigation controls, inline tabs, and search/sidebar slots.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/PageHeader/PageHeader.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/PageHeader/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "breadcrumb",
+        "button",
+        "dropdown-menu",
+        "sheet",
+        "icon-tabs",
+        "navigation-controls",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "use-tab-url-sync",
+      "type": "registry:hook",
+      "title": "useTabUrlSync Hook",
+      "description": "Synchronises active tab state with URL search parameters. Supports permission-filtered tabs.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useTabUrlSync.ts",
+          "type": "registry:file",
+          "target": "src/hooks/useTabUrlSync.ts"
+        }
+      ]
+    },
+    {
+      "name": "app-layout",
+      "type": "registry:component",
+      "title": "AppLayout",
+      "description": "Top-level application layout template with sidebar slot, SidebarProvider, and SidebarInset.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/AppLayout/AppLayout.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/AppLayout/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "ui-sidebar",
+        "utils"
+      ]
+    },
+    {
+      "name": "page-shell",
+      "type": "registry:component",
+      "title": "PageShell",
+      "description": "Page layout template with tabbed navigation, toolbar registration, search slot, and permission-based tab filtering.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/PageShell/PageShell.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/PageShell/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "page-header",
+        "page-subheader",
+        "icon-tabs",
+        "use-tab-url-sync",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
+    },
+    {
+      "name": "entity-detail-template",
+      "type": "registry:component",
+      "title": "EntityDetailTemplate",
+      "description": "Full-page entity detail layout with hero section, tabs, search/sidebar slots, entity navigation, and responsive mobile overlays.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/EntityDetailTemplate/EntityDetailTemplate.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/EntityDetailTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "button",
+        "icon-tabs",
+        "navigation-controls",
+        "entity-detail-header",
+        "utils"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "class-variance-authority"
+      ]
     }
   ]
 }
