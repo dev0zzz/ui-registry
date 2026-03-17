@@ -20,10 +20,11 @@ import {
   Receipt,
   Search,
   ShoppingCart,
+  Tag,
   Truck,
   User,
   UserCog,
-  type LucideIcon,
+  type LucideIcon
 } from 'lucide-react'
 
 // ============================================
@@ -47,7 +48,10 @@ export type SearchEntityType =
   | 'deliveryNote'
   | 'campaign'
   | 'employee'
+  | 'pva'
   | 'department'
+  | 'supplierArticleNumber'
+  | 'productNumber'
   | 'freeText'
 
 export type EntityColor = 'primary' | 'success' | 'warning' | 'violet' | 'secondary'
@@ -79,8 +83,11 @@ export const entityIcons: Record<SearchEntityType, LucideIcon> = {
   deliveryNote: PackageCheck,
   campaign: Megaphone,
   employee: User,
+  pva: UserCog,
   department: Briefcase,
-  freeText: Search,
+  supplierArticleNumber: Tag,
+  productNumber: Package,
+  freeText: Search
 }
 
 // ============================================
@@ -104,64 +111,67 @@ export const entityColors: Record<SearchEntityType, EntityColor> = {
   deliveryNote: 'secondary',
   campaign: 'warning',
   employee: 'warning',
+  pva: 'warning',
   department: 'primary',
-  freeText: 'secondary',
+  supplierArticleNumber: 'violet',
+  productNumber: 'primary',
+  freeText: 'secondary'
 }
 
 export const entityColorClasses: Record<EntityColor, EntityColorClasses> = {
   primary: {
     bg: 'bg-primary/10',
     border: 'border-primary/30',
-    text: 'text-primary dark:text-primary-light-foreground',
+    text: 'text-primary dark:text-primary-light-foreground'
   },
   success: {
     bg: 'bg-success/10',
     border: 'border-success/30',
-    text: 'text-success dark:text-success-light-foreground',
+    text: 'text-success dark:text-success-light-foreground'
   },
   warning: {
     bg: 'bg-warning/10',
     border: 'border-warning/30',
-    text: 'text-warning dark:text-warning-light-foreground',
+    text: 'text-warning dark:text-warning-light-foreground'
   },
   violet: {
     bg: 'bg-violet/10',
     border: 'border-violet/30',
-    text: 'text-violet dark:text-violet-light-foreground',
+    text: 'text-violet dark:text-violet-light-foreground'
   },
   secondary: {
     bg: 'bg-secondary',
     border: 'border-border',
-    text: 'text-secondary-foreground',
-  },
+    text: 'text-secondary-foreground'
+  }
 }
 
 export const entityColorClassesFilled: Record<EntityColor, EntityColorClasses> = {
   primary: {
     bg: 'bg-primary/20',
     border: 'border-primary/50',
-    text: 'text-primary dark:text-primary-light-foreground',
+    text: 'text-primary dark:text-primary-light-foreground'
   },
   success: {
     bg: 'bg-success/20',
     border: 'border-success/50',
-    text: 'text-success dark:text-success-light-foreground',
+    text: 'text-success dark:text-success-light-foreground'
   },
   warning: {
     bg: 'bg-warning/20',
     border: 'border-warning/50',
-    text: 'text-warning dark:text-warning-light-foreground',
+    text: 'text-warning dark:text-warning-light-foreground'
   },
   violet: {
     bg: 'bg-violet/20',
     border: 'border-violet/50',
-    text: 'text-violet dark:text-violet-light-foreground',
+    text: 'text-violet dark:text-violet-light-foreground'
   },
   secondary: {
     bg: 'bg-muted',
     border: 'border-border',
-    text: 'text-foreground',
-  },
+    text: 'text-foreground'
+  }
 }
 
 // ============================================
@@ -178,15 +188,18 @@ export const entityLabels: Record<SearchEntityType, string> = {
   companyGroup: 'Konzern',
   contact: 'Kontakt',
   offer: 'Angebot',
-  contract: 'Vertrag',
+  contract: 'Auftrag',
   order: 'Bestellung',
   invoice: 'Rechnung',
   salesOrder: 'Auftrag',
   deliveryNote: 'Lieferschein',
   campaign: 'Kampagne',
   employee: 'Mitarbeiter',
+  pva: 'PVA',
   department: 'Abteilung',
-  freeText: 'Suche',
+  supplierArticleNumber: 'Lief.-Art.-Nr.',
+  productNumber: 'Art.-Nr.',
+  freeText: 'Suche'
 }
 
 export const entityPluralLabels: Record<SearchEntityType, string> = {
@@ -199,15 +212,18 @@ export const entityPluralLabels: Record<SearchEntityType, string> = {
   companyGroup: 'Konzerne',
   contact: 'Kontakte',
   offer: 'Angebote',
-  contract: 'Verträge',
+  contract: 'Aufträge',
   order: 'Bestellungen',
   invoice: 'Rechnungen',
   salesOrder: 'Aufträge',
   deliveryNote: 'Lieferscheine',
   campaign: 'Kampagnen',
   employee: 'Mitarbeiter',
+  pva: 'PVA',
   department: 'Abteilungen',
-  freeText: 'Suchen',
+  supplierArticleNumber: 'Lief.-Art.-Nrn.',
+  productNumber: 'Art.-Nrn.',
+  freeText: 'Suchen'
 }
 
 // ============================================
@@ -231,8 +247,11 @@ export const allEntityTypes: SearchEntityType[] = [
   'deliveryNote',
   'campaign',
   'employee',
+  'pva',
   'department',
-  'freeText',
+  'supplierArticleNumber',
+  'productNumber',
+  'freeText'
 ]
 
 // ============================================

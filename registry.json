@@ -3470,6 +3470,4450 @@
         "lucide-react",
         "class-variance-authority"
       ]
+    },
+    {
+      "name": "flag-badge",
+      "type": "registry:component",
+      "title": "FlagBadge",
+      "description": "FlagBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/FlagBadge/FlagBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/FlagBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "last-purchase-badge",
+      "type": "registry:component",
+      "title": "LastPurchaseBadge",
+      "description": "LastPurchaseBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/LastPurchaseBadge/LastPurchaseBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/LastPurchaseBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "date-fns",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "level-badge",
+      "type": "registry:component",
+      "title": "LevelBadge",
+      "description": "LevelBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/LevelBadge/LevelBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/LevelBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "marken-logo",
+      "type": "registry:component",
+      "title": "MarkenLogo",
+      "description": "MarkenLogo - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/MarkenLogo/MarkenLogo.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/MarkenLogo/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "roa-badge",
+      "type": "registry:component",
+      "title": "RoaBadge",
+      "description": "RoaBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/RoaBadge/RoaBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/RoaBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "shipping-status-badge",
+      "type": "registry:component",
+      "title": "ShippingStatusBadge",
+      "description": "ShippingStatusBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/ShippingStatusBadge/ShippingStatusBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/ShippingStatusBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "spiral-spinner",
+      "type": "registry:component",
+      "title": "SpiralSpinner",
+      "description": "SpiralSpinner - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/SpiralSpinner/SpiralSpinner.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/SpiralSpinner/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "status-badge",
+      "type": "registry:component",
+      "title": "StatusBadge",
+      "description": "StatusBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/StatusBadge/StatusBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/StatusBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "tophit-provision-badge",
+      "type": "registry:component",
+      "title": "TophitProvisionBadge",
+      "description": "TophitProvisionBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/TophitProvisionBadge/TophitProvisionBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/TophitProvisionBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "turbo-provision-badge",
+      "type": "registry:component",
+      "title": "TurboProvisionBadge",
+      "description": "TurboProvisionBadge - atom component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/atoms/TurboProvisionBadge/TurboProvisionBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/atoms/TurboProvisionBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "active-filter-badges",
+      "type": "registry:component",
+      "title": "ActiveFilterBadges",
+      "description": "ActiveFilterBadges - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ActiveFilterBadges/ActiveFilterBadges.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ActiveFilterBadges/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "article-gallery-card",
+      "type": "registry:component",
+      "title": "ArticleGalleryCard",
+      "description": "ArticleGalleryCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ArticleGalleryCard/ArticleGalleryCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ArticleGalleryCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "qrcode.react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "branchen-preview",
+      "type": "registry:component",
+      "title": "BranchenPreview",
+      "description": "BranchenPreview - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/BranchenPreview/BranchenPreview.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/BranchenPreview/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-card",
+      "type": "registry:component",
+      "title": "CampaignCard",
+      "description": "CampaignCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CampaignCard/CampaignCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CampaignCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-flag-badge",
+      "type": "registry:component",
+      "title": "CampaignFlagBadge",
+      "description": "CampaignFlagBadge - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CampaignFlagBadge/CampaignFlagBadge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CampaignFlagBadge/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "category-tree",
+      "type": "registry:component",
+      "title": "CategoryTree",
+      "description": "CategoryTree - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CategoryTree/CategoryTree.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CategoryTree/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-group-card",
+      "type": "registry:component",
+      "title": "CustomerGroupCard",
+      "description": "CustomerGroupCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerGroupCard/CustomerGroupCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerGroupCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-info-chip",
+      "type": "registry:component",
+      "title": "CustomerInfoChip",
+      "description": "CustomerInfoChip - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerInfoChip/CustomerInfoChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerInfoChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-notes-card",
+      "type": "registry:component",
+      "title": "CustomerNotesCard",
+      "description": "CustomerNotesCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerNotesCard/CustomerNotesCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerNotesCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-segmentation-card",
+      "type": "registry:component",
+      "title": "CustomerSegmentationCard",
+      "description": "CustomerSegmentationCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerSegmentationCard/CustomerSegmentationCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/CustomerSegmentationCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "react-hook-form",
+        "storybook",
+        "zod"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "delivery-addresses-card",
+      "type": "registry:component",
+      "title": "DeliveryAddressesCard",
+      "description": "DeliveryAddressesCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/DeliveryAddressesCard/DeliveryAddressesCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/DeliveryAddressesCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "description-card",
+      "type": "registry:component",
+      "title": "DescriptionCard",
+      "description": "DescriptionCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/DescriptionCard/DescriptionCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/DescriptionCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "html-react-parser"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-autocomplete",
+      "type": "registry:component",
+      "title": "EmployeeAutocomplete",
+      "description": "EmployeeAutocomplete - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeAutocomplete/EmployeeAutocomplete.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeAutocomplete/EmployeeAutocompleteWithRs2Id.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeAutocomplete/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "react-hook-form",
+        "react-toastify",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-info-card",
+      "type": "registry:component",
+      "title": "EmployeeInfoCard",
+      "description": "EmployeeInfoCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeInfoCard/EmployeeInfoCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeInfoCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-info-chip",
+      "type": "registry:component",
+      "title": "EmployeeInfoChip",
+      "description": "EmployeeInfoChip - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeInfoChip/EmployeeInfoChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeeInfoChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-popover",
+      "type": "registry:component",
+      "title": "EmployeePopover",
+      "description": "EmployeePopover - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeePopover/EmployeePopover.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeePopover/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-popover-content",
+      "type": "registry:component",
+      "title": "EmployeePopoverContent",
+      "description": "EmployeePopoverContent - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeePopoverContent/EmployeePopoverContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EmployeePopoverContent/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "entity-info-card",
+      "type": "registry:component",
+      "title": "EntityInfoCard",
+      "description": "EntityInfoCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/EntityInfoCard/EntityInfoCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/EntityInfoCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "generic-gallery-card",
+      "type": "registry:component",
+      "title": "GenericGalleryCard",
+      "description": "GenericGalleryCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/GenericGalleryCard/GenericGalleryCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/GenericGalleryCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "media-filter-chips",
+      "type": "registry:component",
+      "title": "MediaFilterChips",
+      "description": "MediaFilterChips - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/MediaFilterChips/MediaFilterChips.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/MediaFilterChips/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "media-search",
+      "type": "registry:component",
+      "title": "MediaSearch",
+      "description": "MediaSearch - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/MediaSearch/MediaSearch.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/MediaSearch/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook",
+        "use-debounce"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "mobile-search-sheet",
+      "type": "registry:component",
+      "title": "MobileSearchSheet",
+      "description": "MobileSearchSheet - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/MobileSearchSheet/MobileSearchSheet.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/MobileSearchSheet/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "not-sold-gallery-card",
+      "type": "registry:component",
+      "title": "NotSoldGalleryCard",
+      "description": "NotSoldGalleryCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/NotSoldGalleryCard/NotSoldGalleryCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/NotSoldGalleryCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react",
+        "qrcode.react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "payment-conditions-chip",
+      "type": "registry:component",
+      "title": "PaymentConditionsChip",
+      "description": "PaymentConditionsChip - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/PaymentConditionsChip/PaymentConditionsChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/PaymentConditionsChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "payment-info-card",
+      "type": "registry:component",
+      "title": "PaymentInfoCard",
+      "description": "PaymentInfoCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/PaymentInfoCard/PaymentInfoCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/PaymentInfoCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "performance-explanation",
+      "type": "registry:component",
+      "title": "PerformanceExplanation",
+      "description": "PerformanceExplanation - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/PerformanceExplanation/PerformanceExplanation.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/PerformanceExplanation/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "print-media-filter",
+      "type": "registry:component",
+      "title": "PrintMediaFilter",
+      "description": "PrintMediaFilter - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/PrintMediaFilter/PrintMediaFilter.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/PrintMediaFilter/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "@tanstack/react-query",
+        "date-fns",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "print-media-table",
+      "type": "registry:component",
+      "title": "PrintMediaTable",
+      "description": "PrintMediaTable - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/PrintMediaTable/PrintMediaTable.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/PrintMediaTable/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-card",
+      "type": "registry:component",
+      "title": "ProductCard",
+      "description": "ProductCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductCard/ProductCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-downloads-card",
+      "type": "registry:component",
+      "title": "ProductDownloadsCard",
+      "description": "ProductDownloadsCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductDownloadsCard/ProductDownloadsCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductDownloadsCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-image",
+      "type": "registry:component",
+      "title": "ProductImage",
+      "description": "ProductImage - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductImage/ProductImage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductImage/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "qrcode.react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-info-sidebar",
+      "type": "registry:component",
+      "title": "ProductInfoSidebar",
+      "description": "ProductInfoSidebar - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductInfoSidebar/ProductInfoSidebar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductInfoSidebar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-purchase-prices-card",
+      "type": "registry:component",
+      "title": "ProductPurchasePricesCard",
+      "description": "ProductPurchasePricesCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductPurchasePricesCard/ProductPurchasePricesCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductPurchasePricesCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-sell-prices-card",
+      "type": "registry:component",
+      "title": "ProductSellPricesCard",
+      "description": "ProductSellPricesCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductSellPricesCard/ProductSellPricesCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductSellPricesCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-sets-card",
+      "type": "registry:component",
+      "title": "ProductSetsCard",
+      "description": "ProductSetsCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductSetsCard/ProductSetsCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductSetsCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-sidebar",
+      "type": "registry:component",
+      "title": "ProductSidebar",
+      "description": "ProductSidebar - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductSidebar/ProductSidebar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductSidebar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-status-badges",
+      "type": "registry:component",
+      "title": "ProductStatusBadges",
+      "description": "ProductStatusBadges - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ProductStatusBadges/ProductStatusBadges.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ProductStatusBadges/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "release-notes",
+      "type": "registry:component",
+      "title": "ReleaseNotes",
+      "description": "ReleaseNotes - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ReleaseNotes/ReleaseNotes.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ReleaseNotes/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "restricted-mode-toggle",
+      "type": "registry:component",
+      "title": "RestrictedModeToggle",
+      "description": "RestrictedModeToggle - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/RestrictedModeToggle/RestrictedModeToggle.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/RestrictedModeToggle/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "search-entity-tabs",
+      "type": "registry:component",
+      "title": "SearchEntityTabs",
+      "description": "SearchEntityTabs - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SearchEntityTabs/SearchEntityTabs.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SearchEntityTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "selectable-address-card",
+      "type": "registry:component",
+      "title": "SelectableAddressCard",
+      "description": "SelectableAddressCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SelectableAddressCard/SelectableAddressCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SelectableAddressCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "shipping-address-info-chip",
+      "type": "registry:component",
+      "title": "ShippingAddressInfoChip",
+      "description": "ShippingAddressInfoChip - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ShippingAddressInfoChip/ShippingAddressInfoChip.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ShippingAddressInfoChip/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "show-all-data-toggle",
+      "type": "registry:component",
+      "title": "ShowAllDataToggle",
+      "description": "ShowAllDataToggle - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ShowAllDataToggle/ShowAllDataToggle.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ShowAllDataToggle/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "sidebar-logo",
+      "type": "registry:component",
+      "title": "SidebarLogo",
+      "description": "SidebarLogo - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SidebarLogo/SidebarLogo.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SidebarLogo/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "sidebar-section",
+      "type": "registry:component",
+      "title": "SidebarSection",
+      "description": "SidebarSection - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SidebarSection/SidebarSection.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SidebarSection/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "stat-kpi-cells",
+      "type": "registry:component",
+      "title": "StatKpiCells",
+      "description": "StatKpiCells - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/StatKpiCells/StatKpiCells.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/StatKpiCells/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "stat-month-cells",
+      "type": "registry:component",
+      "title": "StatMonthCells",
+      "description": "StatMonthCells - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/StatMonthCells/StatMonthCells.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/StatMonthCells/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "stat-table-header",
+      "type": "registry:component",
+      "title": "StatTableHeader",
+      "description": "StatTableHeader - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/StatTableHeader/StatTableHeader.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/StatTableHeader/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "supplier-contacts-card",
+      "type": "registry:component",
+      "title": "SupplierContactsCard",
+      "description": "SupplierContactsCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SupplierContactsCard/SupplierContactsCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SupplierContactsCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "supplier-notes-card",
+      "type": "registry:component",
+      "title": "SupplierNotesCard",
+      "description": "SupplierNotesCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SupplierNotesCard/SupplierNotesCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SupplierNotesCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "supplier-procurement-card",
+      "type": "registry:component",
+      "title": "SupplierProcurementCard",
+      "description": "SupplierProcurementCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/SupplierProcurementCard/SupplierProcurementCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/SupplierProcurementCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "top-product-gallery-card",
+      "type": "registry:component",
+      "title": "TopProductGalleryCard",
+      "description": "TopProductGalleryCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/TopProductGalleryCard/TopProductGalleryCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/TopProductGalleryCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "qrcode.react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-autocomplete",
+      "type": "registry:component",
+      "title": "UserAutocomplete",
+      "description": "UserAutocomplete - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/UserAutocomplete/UserAutocomplete.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/UserAutocomplete/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/UserAutocomplete/useUserAutocomplete.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook",
+        "use-debounce"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-card",
+      "type": "registry:component",
+      "title": "UserCard",
+      "description": "UserCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/UserCard/UserCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/UserCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-info",
+      "type": "registry:component",
+      "title": "UserInfo",
+      "description": "UserInfo - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/UserInfo/UserInfo.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/UserInfo/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-menu",
+      "type": "registry:component",
+      "title": "UserMenu",
+      "description": "UserMenu - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/UserMenu/UserMenu.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/UserMenu/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "next-themes",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-switch",
+      "type": "registry:component",
+      "title": "UserSwitch",
+      "description": "UserSwitch - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/UserSwitch/UserSwitch.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/UserSwitch/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "vertreterlager-gallery-card",
+      "type": "registry:component",
+      "title": "VertreterlagerGalleryCard",
+      "description": "VertreterlagerGalleryCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/VertreterlagerGalleryCard/VertreterlagerGalleryCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/VertreterlagerGalleryCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react",
+        "qrcode.react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "video-card",
+      "type": "registry:component",
+      "title": "VideoCard",
+      "description": "VideoCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/VideoCard/VideoCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/VideoCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "date-fns",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "weekly-star-cell",
+      "type": "registry:component",
+      "title": "WeeklyStarCell",
+      "description": "WeeklyStarCell - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/WeeklyStarCell/WeeklyStarCell.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/WeeklyStarCell/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "work-group-card",
+      "type": "registry:component",
+      "title": "WorkGroupCard",
+      "description": "WorkGroupCard - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/WorkGroupCard/WorkGroupCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/WorkGroupCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "zoom-controls",
+      "type": "registry:component",
+      "title": "ZoomControls",
+      "description": "ZoomControls - molecule component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/molecules/ZoomControls/ZoomControls.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/molecules/ZoomControls/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "adm-performance-grid",
+      "type": "registry:component",
+      "title": "AdmPerformanceGrid",
+      "description": "AdmPerformanceGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/AdmPerformanceGrid/AdmPerformanceGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/AdmPerformanceGrid/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "article-modals",
+      "type": "registry:component",
+      "title": "ArticleModals",
+      "description": "ArticleModals - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ArticleModals/ArticleChangeDetailModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ArticleModals/ArticleHistoryModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ArticleModals/ArticleNoteModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ArticleModals/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "branchen-verteilungs-chart",
+      "type": "registry:component",
+      "title": "BranchenVerteilungsChart",
+      "description": "BranchenVerteilungsChart - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/BranchenVerteilungsChart/BranchenVerteilungsChart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/BranchenVerteilungsChart/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/BranchenVerteilungsChart/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "recharts"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-customers-grid",
+      "type": "registry:component",
+      "title": "CampaignCustomersGrid",
+      "description": "CampaignCustomersGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignCustomersGrid/CampaignCustomersGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignCustomersGrid/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "@tanstack/react-query",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-drawer",
+      "type": "registry:component",
+      "title": "CampaignDrawer",
+      "description": "CampaignDrawer - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignDrawer/CampaignDrawer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignDrawer/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignDrawer/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "@storybook/nextjs-vite",
+        "date-fns",
+        "react-hook-form",
+        "zod"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-flag-modal",
+      "type": "registry:component",
+      "title": "CampaignFlagModal",
+      "description": "CampaignFlagModal - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignFlagModal/CampaignFlagModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignFlagModal/ContactRetryDrawer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignFlagModal/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignFlagModal/types.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "react-toastify",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-import-modal",
+      "type": "registry:component",
+      "title": "CampaignImportModal",
+      "description": "CampaignImportModal - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignImportModal/CampaignImportModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignImportModal/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "react-dropzone",
+        "react-hook-form",
+        "storybook",
+        "zod"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-kanban",
+      "type": "registry:component",
+      "title": "CampaignKanban",
+      "description": "CampaignKanban - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignKanban/CampaignKanban.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignKanban/CampaignKanbanColumn.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignKanban/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaign-tabs",
+      "type": "registry:component",
+      "title": "CampaignTabs",
+      "description": "CampaignTabs - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignTabs/CampaignDashboardTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignTabs/CampaignOverviewTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CampaignTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "contact-details",
+      "type": "registry:component",
+      "title": "ContactDetails",
+      "description": "ContactDetails - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ContactDetails/ContactDetails.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ContactDetails/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "@storybook/nextjs-vite",
+        "libphonenumber-js",
+        "lucide-react",
+        "react-hook-form",
+        "storybook",
+        "zod"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "contacts-list",
+      "type": "registry:component",
+      "title": "ContactsList",
+      "description": "ContactsList - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ContactsList/ContactsList.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ContactsList/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook",
+        "use-debounce"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "contract-components",
+      "type": "registry:component",
+      "title": "ContractComponents",
+      "description": "ContractComponents - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ContractComponents/ContractDetailPositionsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ContractComponents/ContractPositionsListTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ContractComponents/ContractShippingModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ContractComponents/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "current-week-overview",
+      "type": "registry:component",
+      "title": "CurrentWeekOverview",
+      "description": "CurrentWeekOverview - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CurrentWeekOverview/CurrentWeekOverview.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CurrentWeekOverview/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-heading",
+      "type": "registry:component",
+      "title": "CustomerHeading",
+      "description": "CustomerHeading - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerHeading/CustomerHeading.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerHeading/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-notes-card-with-data",
+      "type": "registry:component",
+      "title": "CustomerNotesCardWithData",
+      "description": "CustomerNotesCardWithData - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerNotesCardWithData/CustomerNotesCardWithData.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerNotesCardWithData/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "@tanstack/react-query",
+        "react-toastify",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-segmentation-card-with-data",
+      "type": "registry:component",
+      "title": "CustomerSegmentationCardWithData",
+      "description": "CustomerSegmentationCardWithData - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerSegmentationCardWithData/CustomerSegmentationCardWithData.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerSegmentationCardWithData/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "@tanstack/react-query",
+        "react-toastify",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-tabs",
+      "type": "registry:component",
+      "title": "CustomerTabs",
+      "description": "CustomerTabs - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerArticleRevenueTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerContactsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerContractsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerOffersTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerPricesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerPurchasedProductsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerSalesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/CustomerTopProductsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/CustomerTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "@tanstack/react-query",
+        "lucide-react",
+        "qrcode.react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "dashboard-content",
+      "type": "registry:component",
+      "title": "DashboardContent",
+      "description": "DashboardContent - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/DashboardContent/DashboardContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DashboardContent/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "dashboard-header",
+      "type": "registry:component",
+      "title": "DashboardHeader",
+      "description": "DashboardHeader - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/DashboardHeader/DashboardHeader.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DashboardHeader/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "date-fns",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "dashboard-overview-cards",
+      "type": "registry:component",
+      "title": "DashboardOverviewCards",
+      "description": "DashboardOverviewCards - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/DashboardOverviewCards/DashboardOverviewCards.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DashboardOverviewCards/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "data-grid",
+      "type": "registry:component",
+      "title": "DataGrid",
+      "description": "DataGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/DataGrid/DataGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DataGrid/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DataGrid/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "@tanstack/react-query",
+        "axios",
+        "class-variance-authority",
+        "clear all",
+        "lucide-react",
+        "react-dom",
+        "storybook",
+        "xlsx"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "department-tabs",
+      "type": "registry:component",
+      "title": "DepartmentTabs",
+      "description": "DepartmentTabs - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/DepartmentTabs/DepartmentEmployeesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DepartmentTabs/DepartmentSecurityTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/DepartmentTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-autocomplete-with-data",
+      "type": "registry:component",
+      "title": "EmployeeAutocompleteWithData",
+      "description": "EmployeeAutocompleteWithData - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeAutocompleteWithData/EmployeeAutocompleteWithData.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeAutocompleteWithData/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "react-hook-form"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-info-chip-with-data",
+      "type": "registry:component",
+      "title": "EmployeeInfoChipWithData",
+      "description": "EmployeeInfoChipWithData - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeInfoChipWithData/EmployeeInfoChipWithData.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeInfoChipWithData/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-modals",
+      "type": "registry:component",
+      "title": "EmployeeModals",
+      "description": "EmployeeModals - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeModals/CreateEmployeeModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeModals/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "@tanstack/react-query",
+        "react-hook-form",
+        "react-toastify"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-popover-with-data",
+      "type": "registry:component",
+      "title": "EmployeePopoverWithData",
+      "description": "EmployeePopoverWithData - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeePopoverWithData/EmployeePopoverWithData.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeePopoverWithData/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-tabs",
+      "type": "registry:component",
+      "title": "EmployeeTabs",
+      "description": "EmployeeTabs - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeTabs/EmployeeDocumentsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeTabs/EmployeeHistoryTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeTabs/EmployeeInfoTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeTabs/EmployeePersonalTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeTabs/EmployeeSecurityTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/EmployeeTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@tanstack/react-query",
+        "lucide-react",
+        "react-toastify"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "health-check",
+      "type": "registry:component",
+      "title": "HealthCheck",
+      "description": "HealthCheck - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/HealthCheck/HealthCheck.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/HealthCheck/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "inventory-table",
+      "type": "registry:component",
+      "title": "InventoryTable",
+      "description": "InventoryTable - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/InventoryTable/InventoryTable.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/InventoryTable/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "lagerkorrektur-modal",
+      "type": "registry:component",
+      "title": "LagerkorrekturModal",
+      "description": "LagerkorrekturModal - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/LagerkorrekturModal/LagerkorrekturHistoryModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/LagerkorrekturModal/LagerkorrekturModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/LagerkorrekturModal/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "new-articles-card",
+      "type": "registry:component",
+      "title": "NewArticlesCard",
+      "description": "NewArticlesCard - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/NewArticlesCard/NewArticlesCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/NewArticlesCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "new-customers-card",
+      "type": "registry:component",
+      "title": "NewCustomersCard",
+      "description": "NewCustomersCard - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/NewCustomersCard/NewCustomersCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/NewCustomersCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "not-sold-components",
+      "type": "registry:component",
+      "title": "NotSoldComponents",
+      "description": "NotSoldComponents - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/NotSoldComponents/NotSoldFlagModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/NotSoldComponents/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/NotSoldComponents/useNotSoldFlagModal.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@tanstack/react-query",
+        "date-fns",
+        "lucide-react",
+        "react-toastify"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "notifications-table",
+      "type": "registry:component",
+      "title": "NotificationsTable",
+      "description": "NotificationsTable - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/NotificationsTable/NotificationsTable.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/NotificationsTable/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "date-fns",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "order-components",
+      "type": "registry:component",
+      "title": "OrderComponents",
+      "description": "OrderComponents - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/OrderComponents/OrderPositionsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/OrderComponents/PaymentDetailsPopover.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/OrderComponents/SupplierContactPopover.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/OrderComponents/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "order-history-table",
+      "type": "registry:component",
+      "title": "OrderHistoryTable",
+      "description": "OrderHistoryTable - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/OrderHistoryTable/OrderHistoryTable.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/OrderHistoryTable/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "price-distribution-chart",
+      "type": "registry:component",
+      "title": "PriceDistributionChart",
+      "description": "PriceDistributionChart - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/PriceDistributionChart/PriceDistributionChart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/PriceDistributionChart/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "recharts"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "price-list-modals",
+      "type": "registry:component",
+      "title": "PriceListModals",
+      "description": "PriceListModals - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/PriceListModals/EditPriceListModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/PriceListModals/UploadPriceListModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/PriceListModals/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "@storybook/nextjs-vite",
+        "date-fns",
+        "lucide-react",
+        "react-hook-form",
+        "react-toastify",
+        "storybook",
+        "zod"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-info-content",
+      "type": "registry:component",
+      "title": "ProductInfoContent",
+      "description": "ProductInfoContent - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ProductInfoContent/ProductInfoContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductInfoContent/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-orders-card",
+      "type": "registry:component",
+      "title": "ProductOrdersCard",
+      "description": "ProductOrdersCard - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ProductOrdersCard/ProductOrdersCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductOrdersCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-price-calculation",
+      "type": "registry:component",
+      "title": "ProductPriceCalculation",
+      "description": "ProductPriceCalculation - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ProductPriceCalculation/ProductPriceCalculation.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductPriceCalculation/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-set-backlog-card",
+      "type": "registry:component",
+      "title": "ProductSetBacklogCard",
+      "description": "ProductSetBacklogCard - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ProductSetBacklogCard/ProductSetBacklogCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductSetBacklogCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-stock-card",
+      "type": "registry:component",
+      "title": "ProductStockCard",
+      "description": "ProductStockCard - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ProductStockCard/ProductStockCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductStockCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-tabs",
+      "type": "registry:component",
+      "title": "ProductTabs",
+      "description": "ProductTabs - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ProductTabs/ProductNotSoldTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductTabs/ProductSetsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductTabs/ProductVariantsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ProductTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "region-performance-grid",
+      "type": "registry:component",
+      "title": "RegionPerformanceGrid",
+      "description": "RegionPerformanceGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/RegionPerformanceGrid/RegionPerformanceGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/RegionPerformanceGrid/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "report-exporter",
+      "type": "registry:component",
+      "title": "ReportExporter",
+      "description": "ReportExporter - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/ReportExporter/ReportExporter.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/ReportExporter/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "sonner",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "rm-performance-grid",
+      "type": "registry:component",
+      "title": "RmPerformanceGrid",
+      "description": "RmPerformanceGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/RmPerformanceGrid/RmPerformanceGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/RmPerformanceGrid/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "roadmap-grid",
+      "type": "registry:component",
+      "title": "RoadmapGrid",
+      "description": "RoadmapGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/RoadmapGrid/RoadmapGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/RoadmapGrid/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "roadmap-header",
+      "type": "registry:component",
+      "title": "RoadmapHeader",
+      "description": "RoadmapHeader - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/RoadmapHeader/RoadmapHeader.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/RoadmapHeader/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "sales-statistics-bar",
+      "type": "registry:component",
+      "title": "SalesStatisticsBar",
+      "description": "SalesStatisticsBar - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/SalesStatisticsBar/SalesStatisticsBar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SalesStatisticsBar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:component",
+      "title": "Sidebar",
+      "description": "Sidebar - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/Sidebar/AppSidebar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/Sidebar/SidebarNavigation.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/Sidebar/SidebarPrimitives.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/Sidebar/SidebarSearch.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/Sidebar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "@tanstack/react-query",
+        "class-variance-authority",
+        "lucide-react",
+        "next-themes",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "smart-grid",
+      "type": "registry:component",
+      "title": "SmartGrid",
+      "description": "SmartGrid - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/SmartGrid/SmartGrid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SmartGrid/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SmartGrid/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "spiral-offer-components",
+      "type": "registry:component",
+      "title": "SpiralOfferComponents",
+      "description": "SpiralOfferComponents - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralOfferComponents/SpiralOfferContext.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralOfferComponents/SpiralOfferDetailPositionsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralOfferComponents/SpiralOfferPositionsListTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralOfferComponents/SpiralOfferRefusalModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralOfferComponents/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@tanstack/react-query",
+        "lucide-react",
+        "react-toastify"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "spiralothek-catalog",
+      "type": "registry:component",
+      "title": "SpiralothekCatalog",
+      "description": "SpiralothekCatalog - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralothekCatalog/SpiralothekCatalog.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SpiralothekCatalog/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "split-search-bar",
+      "type": "registry:component",
+      "title": "SplitSearchBar",
+      "description": "SplitSearchBar - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/SplitSearchBar/SplitSearchBar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SplitSearchBar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "react-dom",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "stat-pivot-table",
+      "type": "registry:component",
+      "title": "StatPivotTable",
+      "description": "StatPivotTable - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/StatPivotTable/StatPivotTable.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/StatPivotTable/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/StatPivotTable/mocks.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/StatPivotTable/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "recharts"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "supplier-tabs",
+      "type": "registry:component",
+      "title": "SupplierTabs",
+      "description": "SupplierTabs - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/SupplierTabs/SupplierOfferPositionsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SupplierTabs/SupplierOrdersTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SupplierTabs/SupplierPriceListTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SupplierTabs/SupplierProductsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SupplierTabs/SupplierSalesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/SupplierTabs/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "unified-search",
+      "type": "registry:component",
+      "title": "UnifiedSearch",
+      "description": "UnifiedSearch - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/UnifiedSearch/UnifiedSearch.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/UnifiedSearch/UnifiedSearchCommand.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/UnifiedSearch/UnifiedSearchPopover.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/UnifiedSearch/UnifiedSearchProvider.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/UnifiedSearch/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@radix-ui/react-visually-hidden",
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react",
+        "react-dom",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-autocomplete-with-data",
+      "type": "registry:component",
+      "title": "UserAutocompleteWithData",
+      "description": "UserAutocompleteWithData - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/UserAutocompleteWithData/UserAutocompleteWithData.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/UserAutocompleteWithData/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "user-switch-modal",
+      "type": "registry:component",
+      "title": "UserSwitchModal",
+      "description": "UserSwitchModal - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/UserSwitchModal/UserSwitchModal.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/UserSwitchModal/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "verpackungseinheiten-card",
+      "type": "registry:component",
+      "title": "VerpackungseinheitenCard",
+      "description": "VerpackungseinheitenCard - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/VerpackungseinheitenCard/VerpackungseinheitenCard.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/VerpackungseinheitenCard/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react",
+        "storybook"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "vertreterlager-summary-bar",
+      "type": "registry:component",
+      "title": "VertreterlagerSummaryBar",
+      "description": "VertreterlagerSummaryBar - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/VertreterlagerSummaryBar/VertreterlagerSummaryBar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/VertreterlagerSummaryBar/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "workgroup-modals",
+      "type": "registry:component",
+      "title": "WorkgroupModals",
+      "description": "WorkgroupModals - organism component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/organisms/WorkgroupModals/AddWorkGroupDialog.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/WorkgroupModals/EditWorkGroupSheet.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/organisms/WorkgroupModals/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@hookform/resolvers",
+        "lucide-react",
+        "react-hook-form",
+        "zod"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "app-page",
+      "type": "registry:component",
+      "title": "AppPage",
+      "description": "AppPage - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/AppPage/AppPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/AppPage/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "campaigns-list-template",
+      "type": "registry:component",
+      "title": "CampaignsListTemplate",
+      "description": "CampaignsListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/CampaignsListTemplate/CampaignsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/CampaignsListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "contracts-list-template",
+      "type": "registry:component",
+      "title": "ContractsListTemplate",
+      "description": "ContractsListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/ContractsListTemplate/ContractsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/ContractsListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "customer-detail-template",
+      "type": "registry:component",
+      "title": "CustomerDetailTemplate",
+      "description": "CustomerDetailTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/CustomerDetailTemplate/CustomerInfoContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/CustomerDetailTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "departments-list-template",
+      "type": "registry:component",
+      "title": "DepartmentsListTemplate",
+      "description": "DepartmentsListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/DepartmentsListTemplate/DepartmentsListPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/DepartmentsListTemplate/DepartmentsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/DepartmentsListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employee-presence-list-template",
+      "type": "registry:component",
+      "title": "EmployeePresenceListTemplate",
+      "description": "EmployeePresenceListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/EmployeePresenceListTemplate/EmployeePresenceListPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/EmployeePresenceListTemplate/EmployeePresenceTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/EmployeePresenceListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@internationalized/date",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "employees-list-template",
+      "type": "registry:component",
+      "title": "EmployeesListTemplate",
+      "description": "EmployeesListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/EmployeesListTemplate/EmployeeChangeHistoryTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/EmployeesListTemplate/EmployeesListPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/EmployeesListTemplate/EmployeesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/EmployeesListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "info-page-template",
+      "type": "registry:component",
+      "title": "InfoPageTemplate",
+      "description": "InfoPageTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/InfoPageTemplate/InfoPageTemplate.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/InfoPageTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "orders-list-template",
+      "type": "registry:component",
+      "title": "OrdersListTemplate",
+      "description": "OrdersListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/OrdersListTemplate/OrdersTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/OrdersListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "performance-analysis-template",
+      "type": "registry:component",
+      "title": "PerformanceAnalysisTemplate",
+      "description": "PerformanceAnalysisTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/PerformanceAnalysisTemplate/PerformanceAnalysisPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/PerformanceAnalysisTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "product-detail-template",
+      "type": "registry:component",
+      "title": "ProductDetailTemplate",
+      "description": "ProductDetailTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/ProductDetailTemplate/ProductDetailTemplate.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/ProductDetailTemplate/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/ProductDetailTemplate/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "reports-template",
+      "type": "registry:component",
+      "title": "ReportsTemplate",
+      "description": "ReportsTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/ReportsTemplate/ReportsPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/ReportsTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "restricted-content",
+      "type": "registry:component",
+      "title": "RestrictedContent",
+      "description": "RestrictedContent - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/RestrictedContent/RestrictedContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/RestrictedContent/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@storybook/nextjs-vite",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "roadmap-template",
+      "type": "registry:component",
+      "title": "RoadmapTemplate",
+      "description": "RoadmapTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/RoadmapTemplate/RoadmapPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/RoadmapTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "spiral-offers-list-template",
+      "type": "registry:component",
+      "title": "SpiralOffersListTemplate",
+      "description": "SpiralOffersListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/SpiralOffersListTemplate/SpiralOffersTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/SpiralOffersListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "spiralothek-template",
+      "type": "registry:component",
+      "title": "SpiralothekTemplate",
+      "description": "SpiralothekTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/SpiralothekTemplate/SpiralothekContext.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/SpiralothekTemplate/SpiralothekPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/SpiralothekTemplate/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/SpiralothekTemplate/types.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "@microsoft/microsoft-graph-types",
+        "@tanstack/react-query"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "supplier-detail-template",
+      "type": "registry:component",
+      "title": "SupplierDetailTemplate",
+      "description": "SupplierDetailTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/SupplierDetailTemplate/SupplierInfoContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/SupplierDetailTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "workgroups-list-template",
+      "type": "registry:component",
+      "title": "WorkgroupsListTemplate",
+      "description": "WorkgroupsListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/WorkgroupsListTemplate/WorkgroupsContent.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkgroupsListTemplate/WorkgroupsListPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkgroupsListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "workhours-list-template",
+      "type": "registry:component",
+      "title": "WorkhoursListTemplate",
+      "description": "WorkhoursListTemplate - template component.",
+      "files": [
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/AbsencesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/DailyWorkSummaryMatrixTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/DailyWorkSummaryTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/EmployeeContractsTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/MonthlyWorkSummaryTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/NonWorkingDaysTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/TimeTypesTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/WorkhourTrackingTab.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/WorkhoursListPage.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/new-york/atomic/templates/WorkhoursListTemplate/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ]
+    },
+    {
+      "name": "use-direct-hit",
+      "type": "registry:component",
+      "title": "useDirectHit",
+      "description": "React hook: useDirectHit",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useDirectHit.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/useDirectHit.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-environment",
+      "type": "registry:component",
+      "title": "useEnvironment",
+      "description": "React hook: useEnvironment",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useEnvironment.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/useEnvironment.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-grid-tab-detection",
+      "type": "registry:component",
+      "title": "useGridTabDetection",
+      "description": "React hook: useGridTabDetection",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useGridTabDetection.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/useGridTabDetection.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-html-theme",
+      "type": "registry:component",
+      "title": "useHtmlTheme",
+      "description": "React hook: useHtmlTheme",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useHtmlTheme.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/useHtmlTheme.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-info-modal",
+      "type": "registry:component",
+      "title": "useInfoModal",
+      "description": "React hook: useInfoModal",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useInfoModal.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/useInfoModal.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-navigation-history",
+      "type": "registry:component",
+      "title": "useNavigationHistory",
+      "description": "React hook: useNavigationHistory",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useNavigationHistory.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/useNavigationHistory.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-notifications",
+      "type": "registry:component",
+      "title": "useNotifications",
+      "description": "React hook: useNotifications",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useNotifications.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/useNotifications.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-pwa-install",
+      "type": "registry:component",
+      "title": "usePWAInstall",
+      "description": "React hook: usePWAInstall",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/usePWAInstall.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/usePWAInstall.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-permission-signal-r",
+      "type": "registry:component",
+      "title": "usePermissionSignalR",
+      "description": "React hook: usePermissionSignalR",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/usePermissionSignalR.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/usePermissionSignalR.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-restricted-mode",
+      "type": "registry:component",
+      "title": "useRestrictedMode",
+      "description": "React hook: useRestrictedMode",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useRestrictedMode.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/useRestrictedMode.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-roa-colors",
+      "type": "registry:component",
+      "title": "useRoaColors",
+      "description": "React hook: useRoaColors",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useRoaColors.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/useRoaColors.tsx"
+        }
+      ]
+    },
+    {
+      "name": "use-show-all-data",
+      "type": "registry:component",
+      "title": "useShowAllData",
+      "description": "React hook: useShowAllData",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/useShowAllData.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/useShowAllData.ts"
+        }
+      ]
+    },
+    {
+      "name": "hooks-campaigns",
+      "type": "registry:component",
+      "title": "campaigns hooks",
+      "description": "Hooks for campaigns domain.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/campaigns/index.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/campaigns/index.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/campaigns/usePrintMedia.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/campaigns/usePrintMedia.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/campaigns/usePrintMediaFilterOptions.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/campaigns/usePrintMediaFilterOptions.ts"
+        }
+      ]
+    },
+    {
+      "name": "hooks-employees",
+      "type": "registry:component",
+      "title": "employees hooks",
+      "description": "Hooks for employees domain.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/employees/index.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/index.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/employees/useEmployeeAddressInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/useEmployeeAddressInfo.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/employees/useEmployeeBankInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/useEmployeeBankInfo.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/employees/useEmployeeFamilyInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/useEmployeeFamilyInfo.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/employees/useEmployeeMiscInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/useEmployeeMiscInfo.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/employees/usePersonalInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/usePersonalInfo.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/employees/useWebShopInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/employees/useWebShopInfo.ts"
+        }
+      ]
+    },
+    {
+      "name": "hooks-factories",
+      "type": "registry:component",
+      "title": "factories hooks",
+      "description": "Hooks for factories domain.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/factories/constants/errorMessages.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/factories/errorMessages.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/factories/index.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/factories/index.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/factories/types/crudFactory.types.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/factories/crudFactory.types.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/factories/useCrudFactory.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/factories/useCrudFactory.ts"
+        }
+      ]
+    },
+    {
+      "name": "hooks-permissions",
+      "type": "registry:component",
+      "title": "permissions hooks",
+      "description": "Hooks for permissions domain.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/permissions/index.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/permissions/index.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/permissions/useCanOpenDetails.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/permissions/useCanOpenDetails.ts"
+        }
+      ]
+    },
+    {
+      "name": "hooks-requests",
+      "type": "registry:component",
+      "title": "requests hooks",
+      "description": "Hooks for requests domain.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/requests/useCampaign.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCampaign.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useContactFilterOptions.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useContactFilterOptions.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerContacts.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerContacts.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerContactsData.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerContactsData.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerHasBonus.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerHasBonus.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerHasFlyer.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerHasFlyer.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerHasWelcomeBonus.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerHasWelcomeBonus.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerInfo.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerInfo.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useCustomerPrice.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useCustomerPrice.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useDepartments.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useDepartments.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useGetMyAdmNrs.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useGetMyAdmNrs.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useGetMyIdmNrs.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useGetMyIdmNrs.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useGetMyRegions.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useGetMyRegions.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useGetMyRmNrs.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useGetMyRmNrs.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useGetMySaleGroups.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useGetMySaleGroups.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useGetPvas.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useGetPvas.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useIsAdmin.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useIsAdmin.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useLagerkorrektur.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useLagerkorrektur.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useMyPermissions.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useMyPermissions.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useNewArticles.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useNewArticles.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useNewCustomers.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useNewCustomers.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useOpenOffers.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useOpenOffers.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/usePackageSize.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/usePackageSize.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useProductBrancheStatistics.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useProductBrancheStatistics.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useProductDetailBundle.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useProductDetailBundle.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useProductDetailData.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useProductDetailData.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useProductPrices.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useProductPrices.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useProductSuppliers.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useProductSuppliers.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useRecentContracts.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useRecentContracts.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useRecentOrders.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useRecentOrders.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useRegionAndSalesGroupFilterOptions.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useRegionAndSalesGroupFilterOptions.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useRequest.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useRequest.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useRequestWithSignal.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useRequestWithSignal.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useRs2Departments.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useRs2Departments.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useSalesStatistics.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useSalesStatistics.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useSegmentations.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useSegmentations.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useSupplierMeta.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useSupplierMeta.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useUserContactInformation.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useUserContactInformation.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useUserContactInformationByRs2Id.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useUserContactInformationByRs2Id.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useUserPermissions.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useUserPermissions.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useUsersData.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useUsersData.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useVertreterlagerSummary.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useVertreterlagerSummary.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useWorkGroups.tsx",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useWorkGroups.tsx"
+        },
+        {
+          "path": "registry/new-york/hooks/requests/useWorkgroups.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/requests/useWorkgroups.ts"
+        }
+      ]
+    },
+    {
+      "name": "hooks-workgroups",
+      "type": "registry:component",
+      "title": "workgroups hooks",
+      "description": "Hooks for workgroups domain.",
+      "files": [
+        {
+          "path": "registry/new-york/hooks/workgroups/index.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/workgroups/index.ts"
+        },
+        {
+          "path": "registry/new-york/hooks/workgroups/useWorkGroupInfo.ts",
+          "type": "registry:hook",
+          "target": "src/hooks/workgroups/useWorkGroupInfo.ts"
+        }
+      ]
+    },
+    {
+      "name": "campaign-types",
+      "type": "registry:component",
+      "title": "campaign.types",
+      "description": "Type definitions: campaign.types",
+      "files": [
+        {
+          "path": "registry/new-york/types/campaign.types.ts",
+          "type": "registry:file",
+          "target": "src/types/campaign.types.ts"
+        }
+      ]
+    },
+    {
+      "name": "grid-types",
+      "type": "registry:component",
+      "title": "grid.types",
+      "description": "Type definitions: grid.types",
+      "files": [
+        {
+          "path": "registry/new-york/types/grid.types.ts",
+          "type": "registry:file",
+          "target": "src/types/grid.types.ts"
+        }
+      ]
+    },
+    {
+      "name": "sales-types",
+      "type": "registry:component",
+      "title": "sales.types",
+      "description": "Type definitions: sales.types",
+      "files": [
+        {
+          "path": "registry/new-york/types/sales.types.ts",
+          "type": "registry:file",
+          "target": "src/types/sales.types.ts"
+        }
+      ]
+    },
+    {
+      "name": "spiralothek",
+      "type": "registry:component",
+      "title": "spiralothek",
+      "description": "Type definitions: spiralothek",
+      "files": [
+        {
+          "path": "registry/new-york/types/spiralothek.ts",
+          "type": "registry:file",
+          "target": "src/types/spiralothek.ts"
+        }
+      ]
+    },
+    {
+      "name": "stats",
+      "type": "registry:component",
+      "title": "stats",
+      "description": "Type definitions: stats",
+      "files": [
+        {
+          "path": "registry/new-york/types/stats.ts",
+          "type": "registry:file",
+          "target": "src/types/stats.ts"
+        }
+      ]
+    },
+    {
+      "name": "status-types",
+      "type": "registry:component",
+      "title": "status.types",
+      "description": "Type definitions: status.types",
+      "files": [
+        {
+          "path": "registry/new-york/types/status.types.ts",
+          "type": "registry:file",
+          "target": "src/types/status.types.ts"
+        }
+      ]
     }
   ]
 }

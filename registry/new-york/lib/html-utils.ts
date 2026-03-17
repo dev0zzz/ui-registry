@@ -42,13 +42,13 @@ export function cleanProductHtml(html: string): string {
 export function stripHtmlTags(html: string | null | undefined): string {
   if (!html) return ''
   return html
-    .replace(/<[^>]*>/g, ' ')           // Remove HTML tags
-    .replace(/&nbsp;/g, ' ')            // Replace nbsp
-    .replace(/&amp;/g, '&')             // Decode &
-    .replace(/&lt;/g, '<')              // Decode <
-    .replace(/&gt;/g, '>')              // Decode >
-    .replace(/&quot;/g, '"')            // Decode "
-    .replace(/&#39;/g, "'")             // Decode '
-    .replace(/\s+/g, ' ')               // Collapse whitespace
+    .replace(/<[^>]*>/g, ' ') // Remove HTML tags
+    .replace(/&nbsp;/g, ' ') // Replace nbsp
+    .replace(/&amp;/g, '&') // Decode &
+    .replace(/&lt;/g, '<') // Decode <
+    .replace(/&gt;/g, '>') // Decode >
+    .replace(/&quot;/g, '"') // Decode "
+    .replace(/&#39;/g, "'") // Decode '
+    .replace(/\s+/g, ' ') // Collapse whitespace
     .trim()
 }

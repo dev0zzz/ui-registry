@@ -1,0 +1,7 @@
+export { ContactDetails, type ContactDetailsProps } from './ContactDetails'
+export { ContactHeader, type ContactHeaderProps } from './components/ContactHeader'
+export { CatalogsTab, type CatalogsTabProps } from './components/tabs/CatalogsTab'
+export { NotesTab, type NotesTabProps } from './components/tabs/NotesTab'
+export { AddressTab, type AddressTabProps } from './components/tabs/AddressTab'
+export { EditContactButton, type EditContactButtonProps, type EditTab } from './components/modals/EditContactButton'
+export { DeleteContactButton, type DeleteContactButtonProps } from './components/modals/DeleteContactButton'

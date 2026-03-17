@@ -1,0 +1,1 @@
+export { useCanOpenDetails } from './useCanOpenDetails'
